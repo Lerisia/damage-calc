@@ -2,11 +2,11 @@
   "_meta": {
     "source": "Pokemon Champions in-game Battle Data via pokechamdb.com",
     "format": "Season M-8 / single",
-    "updatedAt": "2026-11-29",
+    "updatedAt": "2026-11-30",
     "curatedBy": "auto: pokechamdb.com (defaultMoves = role/group rule of 2026-04-30)",
     "notes": "Entries ordered by descending in-game usage. Fetched via spread scraping of pokechamdb's RSC payloads; names mapped JP→EN via nameJa/dexNo.",
     "fillFrom": "champs.pokedb.tokyo — species the primary source had not ranked yet, ranked after its last entry",
-    "fillUpdatedAt": "2026-11-29"
+    "fillUpdatedAt": "2026-11-30"
   },
   "Garchomp": {
     "usageRank": 1,
@@ -23,23 +23,23 @@
     "items": [
       {
         "name": "garchompite-z",
-        "pct": 32.3
+        "pct": 32.1
       },
       {
         "name": "choice-scarf",
-        "pct": 21.7
+        "pct": 21.4
       },
       {
         "name": "focus-sash",
-        "pct": 16.8
+        "pct": 16.9
       },
       {
         "name": "sitrus-berry",
-        "pct": 10.7
+        "pct": 10.9
       },
       {
         "name": "rocky-helmet",
-        "pct": 8.0
+        "pct": 8.3
       },
       {
         "name": "haban-berry",
@@ -51,7 +51,7 @@
       },
       {
         "name": "leftovers",
-        "pct": 1.4
+        "pct": 1.5
       },
       {
         "name": "life-orb",
@@ -65,31 +65,31 @@
     "moves": [
       {
         "name": "Earthquake",
-        "pct": 75.1
+        "pct": 75.2
       },
       {
         "name": "Stealth Rock",
-        "pct": 39.6
+        "pct": 39.9
       },
       {
         "name": "Outrage",
-        "pct": 28.0
+        "pct": 27.8
       },
       {
         "name": "Dragon Tail",
-        "pct": 24.5
-      },
-      {
-        "name": "Rock Tomb",
-        "pct": 24.1
+        "pct": 24.9
       },
       {
         "name": "Flamethrower",
         "pct": 24.1
       },
       {
+        "name": "Rock Tomb",
+        "pct": 23.9
+      },
+      {
         "name": "Scale Shot",
-        "pct": 23.4
+        "pct": 23.3
       },
       {
         "name": "Draco Meteor",
@@ -97,7 +97,7 @@
       },
       {
         "name": "Swords Dance",
-        "pct": 17.6
+        "pct": 17.5
       },
       {
         "name": "Earth Power",
@@ -111,19 +111,19 @@
       },
       {
         "name": "Adamant",
-        "pct": 23.7
+        "pct": 23.4
       },
       {
         "name": "Timid",
-        "pct": 18.0
+        "pct": 17.9
       },
       {
         "name": "Impish",
-        "pct": 14.9
+        "pct": 15.1
       },
       {
         "name": "Modest",
-        "pct": 4.8
+        "pct": 4.9
       },
       {
         "name": "Naive",
@@ -131,7 +131,7 @@
       },
       {
         "name": "Careful",
-        "pct": 2.5
+        "pct": 2.6
       },
       {
         "name": "Hasty",
@@ -155,7 +155,7 @@
         "name": "Earthquake"
       },
       {
-        "name": "Rock Tomb"
+        "name": "Flamethrower"
       },
       {
         "name": "Stealth Rock"
@@ -192,31 +192,31 @@
     "moves": [
       {
         "name": "Earthquake",
-        "pct": 75.1
+        "pct": 75.2
       },
       {
         "name": "Stealth Rock",
-        "pct": 39.6
+        "pct": 39.9
       },
       {
         "name": "Outrage",
-        "pct": 28.0
+        "pct": 27.8
       },
       {
         "name": "Dragon Tail",
-        "pct": 24.5
-      },
-      {
-        "name": "Rock Tomb",
-        "pct": 24.1
+        "pct": 24.9
       },
       {
         "name": "Flamethrower",
         "pct": 24.1
       },
       {
+        "name": "Rock Tomb",
+        "pct": 23.9
+      },
+      {
         "name": "Scale Shot",
-        "pct": 23.4
+        "pct": 23.3
       },
       {
         "name": "Draco Meteor",
@@ -224,7 +224,7 @@
       },
       {
         "name": "Swords Dance",
-        "pct": 17.6
+        "pct": 17.5
       },
       {
         "name": "Earth Power",
@@ -239,7 +239,7 @@
         "name": "Earthquake"
       },
       {
-        "name": "Rock Tomb"
+        "name": "Flamethrower"
       },
       {
         "name": "Stealth Rock"
@@ -252,19 +252,19 @@
       },
       {
         "name": "Adamant",
-        "pct": 23.7
+        "pct": 23.4
       },
       {
         "name": "Timid",
-        "pct": 18.0
+        "pct": 17.9
       },
       {
         "name": "Impish",
-        "pct": 14.9
+        "pct": 15.1
       },
       {
         "name": "Modest",
-        "pct": 4.8
+        "pct": 4.9
       },
       {
         "name": "Naive",
@@ -272,7 +272,7 @@
       },
       {
         "name": "Careful",
-        "pct": 2.5
+        "pct": 2.6
       },
       {
         "name": "Hasty",
@@ -293,17 +293,17 @@
     "abilities": [
       {
         "name": "Torrent",
-        "pct": 90.6
+        "pct": 90.5
       },
       {
         "name": "Liquid Voice",
-        "pct": 9.4
+        "pct": 9.5
       }
     ],
     "items": [
       {
         "name": "sitrus-berry",
-        "pct": 51.2
+        "pct": 51.3
       },
       {
         "name": "leftovers",
@@ -315,11 +315,11 @@
       },
       {
         "name": "chesto-berry",
-        "pct": 6.8
+        "pct": 6.7
       },
       {
         "name": "focus-sash",
-        "pct": 3.8
+        "pct": 3.7
       },
       {
         "name": "mystic-water",
@@ -339,7 +339,7 @@
       },
       {
         "name": "choice-scarf",
-        "pct": 0.5
+        "pct": 0.4
       }
     ],
     "moves": [
@@ -349,45 +349,45 @@
       },
       {
         "name": "Sparkling Aria",
-        "pct": 76.5
+        "pct": 76.8
       },
       {
         "name": "Aqua Jet",
-        "pct": 65.1
+        "pct": 65.2
       },
       {
         "name": "Encore",
-        "pct": 53.4
+        "pct": 53.2
       },
       {
         "name": "Calm Mind",
-        "pct": 29.5
+        "pct": 29.3
       },
       {
         "name": "Surf",
-        "pct": 14.9
+        "pct": 14.6
       },
       {
         "name": "Flip Turn",
-        "pct": 13.2
+        "pct": 13.5
       },
       {
         "name": "Psychic Noise",
-        "pct": 10.6
-      },
-      {
-        "name": "Substitute",
-        "pct": 6.9
+        "pct": 10.5
       },
       {
         "name": "Rest",
-        "pct": 6.9
+        "pct": 6.8
+      },
+      {
+        "name": "Substitute",
+        "pct": 6.8
       }
     ],
     "natures": [
       {
         "name": "Modest",
-        "pct": 77.5
+        "pct": 77.1
       },
       {
         "name": "Bold",
@@ -395,7 +395,7 @@
       },
       {
         "name": "Quiet",
-        "pct": 5.7
+        "pct": 5.9
       },
       {
         "name": "Calm",
@@ -403,7 +403,7 @@
       },
       {
         "name": "Timid",
-        "pct": 1.5
+        "pct": 1.6
       },
       {
         "name": "Relaxed",
@@ -423,7 +423,7 @@
       },
       {
         "name": "Hasty",
-        "pct": 0.0
+        "pct": 0.1
       }
     ],
     "teras": [],
@@ -455,21 +455,21 @@
     "abilities": [
       {
         "name": "Blaze",
-        "pct": 89.6
+        "pct": 89.4
       },
       {
         "name": "Solar Power",
-        "pct": 10.4
+        "pct": 10.6
       }
     ],
     "items": [
       {
         "name": "charizardite-y",
-        "pct": 68.9
+        "pct": 69.0
       },
       {
         "name": "charizardite-x",
-        "pct": 29.5
+        "pct": 29.4
       },
       {
         "name": "choice-scarf",
@@ -507,39 +507,39 @@
     "moves": [
       {
         "name": "Solar Beam",
-        "pct": 67.6
+        "pct": 67.7
       },
       {
         "name": "Flamethrower",
-        "pct": 45.6
+        "pct": 45.8
       },
       {
         "name": "Dragon Pulse",
-        "pct": 39.0
+        "pct": 38.9
       },
       {
         "name": "Roost",
-        "pct": 32.4
+        "pct": 32.6
       },
       {
         "name": "Flare Blitz",
-        "pct": 28.2
+        "pct": 28.0
       },
       {
         "name": "Air Slash",
-        "pct": 23.7
+        "pct": 23.8
       },
       {
         "name": "Weather Ball",
-        "pct": 22.3
+        "pct": 22.1
       },
       {
         "name": "Dragon Dance",
-        "pct": 20.2
+        "pct": 20.3
       },
       {
         "name": "Thunder Punch",
-        "pct": 19.3
+        "pct": 19.2
       },
       {
         "name": "Dragon Claw",
@@ -549,15 +549,15 @@
     "natures": [
       {
         "name": "Modest",
-        "pct": 46.1
+        "pct": 46.0
       },
       {
         "name": "Timid",
-        "pct": 16.6
+        "pct": 16.9
       },
       {
         "name": "Jolly",
-        "pct": 16.3
+        "pct": 16.2
       },
       {
         "name": "Adamant",
@@ -565,7 +565,7 @@
       },
       {
         "name": "Bold",
-        "pct": 5.9
+        "pct": 5.8
       },
       {
         "name": "Calm",
@@ -577,7 +577,7 @@
       },
       {
         "name": "Hasty",
-        "pct": 0.2
+        "pct": 0.3
       },
       {
         "name": "Impish",
@@ -903,15 +903,15 @@
     }
   },
   "Archaludon": {
-    "usageRank": 5,
+    "usageRank": 4,
     "abilities": [
       {
         "name": "Stamina",
-        "pct": 68.9
+        "pct": 69.2
       },
       {
         "name": "Sturdy",
-        "pct": 31.0
+        "pct": 30.7
       },
       {
         "name": "Stalwart",
@@ -925,15 +925,15 @@
       },
       {
         "name": "leftovers",
-        "pct": 18.0
+        "pct": 18.5
       },
       {
         "name": "red-card",
-        "pct": 12.5
+        "pct": 12.4
       },
       {
         "name": "white-herb",
-        "pct": 8.5
+        "pct": 8.4
       },
       {
         "name": "choice-scarf",
@@ -941,29 +941,29 @@
       },
       {
         "name": "air-balloon",
-        "pct": 6.7
+        "pct": 6.6
       },
       {
         "name": "expert-belt",
-        "pct": 6.2
+        "pct": 6.0
       },
       {
         "name": "scope-lens",
-        "pct": 2.3
+        "pct": 2.2
       },
       {
         "name": "rocky-helmet",
-        "pct": 2.1
+        "pct": 2.2
       },
       {
         "name": "dragon-fang",
-        "pct": 1.9
+        "pct": 1.8
       }
     ],
     "moves": [
       {
         "name": "Draco Meteor",
-        "pct": 67.8
+        "pct": 67.7
       },
       {
         "name": "Flash Cannon",
@@ -975,11 +975,11 @@
       },
       {
         "name": "Stealth Rock",
-        "pct": 52.9
+        "pct": 53.0
       },
       {
         "name": "Dragon Tail",
-        "pct": 20.3
+        "pct": 20.7
       },
       {
         "name": "Roar",
@@ -987,37 +987,37 @@
       },
       {
         "name": "Electro Shot",
-        "pct": 18.2
+        "pct": 18.3
       },
       {
         "name": "Dragon Pulse",
-        "pct": 17.9
+        "pct": 17.8
       },
       {
         "name": "Dark Pulse",
-        "pct": 17.6
+        "pct": 17.2
       },
       {
         "name": "Steel Beam",
-        "pct": 17.2
+        "pct": 17.0
       }
     ],
     "natures": [
       {
         "name": "Modest",
-        "pct": 45.0
+        "pct": 44.8
       },
       {
         "name": "Bold",
-        "pct": 20.6
+        "pct": 20.8
       },
       {
         "name": "Timid",
-        "pct": 15.5
+        "pct": 15.4
       },
       {
         "name": "Calm",
-        "pct": 13.0
+        "pct": 13.1
       },
       {
         "name": "Impish",
@@ -1033,7 +1033,7 @@
       },
       {
         "name": "Sassy",
-        "pct": 0.8
+        "pct": 0.9
       },
       {
         "name": "Quiet",
@@ -1087,15 +1087,15 @@
       },
       {
         "name": "leftovers",
-        "pct": 32.4
+        "pct": 32.2
       },
       {
         "name": "rocky-helmet",
-        "pct": 16.2
+        "pct": 16.4
       },
       {
         "name": "smooth-rock",
-        "pct": 0.9
+        "pct": 1.0
       },
       {
         "name": "red-card",
@@ -1125,19 +1125,19 @@
     "moves": [
       {
         "name": "Earthquake",
-        "pct": 97.4
+        "pct": 97.3
       },
       {
         "name": "Yawn",
-        "pct": 95.2
+        "pct": 95.1
       },
       {
         "name": "Stealth Rock",
-        "pct": 77.5
+        "pct": 77.8
       },
       {
         "name": "Slack Off",
-        "pct": 58.1
+        "pct": 58.0
       },
       {
         "name": "Whirlwind",
@@ -1145,7 +1145,7 @@
       },
       {
         "name": "Ice Fang",
-        "pct": 16.1
+        "pct": 16.0
       },
       {
         "name": "Protect",
@@ -1153,7 +1153,7 @@
       },
       {
         "name": "Roar",
-        "pct": 2.3
+        "pct": 2.4
       },
       {
         "name": "Rock Tomb",
@@ -1167,7 +1167,7 @@
     "natures": [
       {
         "name": "Impish",
-        "pct": 68.1
+        "pct": 68.0
       },
       {
         "name": "Careful",
@@ -1175,7 +1175,7 @@
       },
       {
         "name": "Relaxed",
-        "pct": 3.6
+        "pct": 3.7
       },
       {
         "name": "Sassy",
@@ -2551,7 +2551,7 @@
     "abilities": [
       {
         "name": "Adaptability",
-        "pct": 96.4
+        "pct": 96.3
       },
       {
         "name": "Swift Swim",
@@ -2565,11 +2565,11 @@
     "items": [
       {
         "name": "choice-scarf",
-        "pct": 55.3
+        "pct": 55.7
       },
       {
         "name": "spell-tag",
-        "pct": 15.3
+        "pct": 15.0
       },
       {
         "name": "mystic-water",
@@ -2577,7 +2577,7 @@
       },
       {
         "name": "focus-sash",
-        "pct": 7.4
+        "pct": 7.5
       },
       {
         "name": "life-orb",
@@ -2611,31 +2611,31 @@
       },
       {
         "name": "Wave Crash",
-        "pct": 93.0
+        "pct": 93.1
       },
       {
         "name": "Aqua Jet",
-        "pct": 91.5
+        "pct": 91.3
       },
       {
         "name": "Flip Turn",
-        "pct": 64.3
+        "pct": 64.5
       },
       {
         "name": "Agility",
-        "pct": 20.9
+        "pct": 20.5
       },
       {
         "name": "Substitute",
-        "pct": 11.3
+        "pct": 11.1
       },
       {
         "name": "Ice Fang",
-        "pct": 3.1
+        "pct": 3.2
       },
       {
         "name": "Psychic Fangs",
-        "pct": 2.8
+        "pct": 2.9
       },
       {
         "name": "Head Smash",
@@ -2643,25 +2643,25 @@
       },
       {
         "name": "Liquidation",
-        "pct": 1.7
+        "pct": 1.8
       }
     ],
     "natures": [
       {
         "name": "Jolly",
-        "pct": 49.3
+        "pct": 49.6
       },
       {
         "name": "Adamant",
-        "pct": 47.5
+        "pct": 47.1
       },
       {
         "name": "Brave",
-        "pct": 1.4
+        "pct": 1.3
       },
       {
         "name": "Naughty",
-        "pct": 0.4
+        "pct": 0.5
       },
       {
         "name": "Naive",
@@ -3045,7 +3045,7 @@
     }
   },
   "Mimikyu": {
-    "usageRank": 4,
+    "usageRank": 6,
     "abilities": [
       {
         "name": "Disguise",
@@ -3055,11 +3055,11 @@
     "items": [
       {
         "name": "life-orb",
-        "pct": 77.0
+        "pct": 76.9
       },
       {
         "name": "spell-tag",
-        "pct": 3.9
+        "pct": 3.8
       },
       {
         "name": "scope-lens",
@@ -3067,7 +3067,7 @@
       },
       {
         "name": "rocky-helmet",
-        "pct": 3.2
+        "pct": 3.3
       },
       {
         "name": "lum-berry",
@@ -3079,15 +3079,15 @@
       },
       {
         "name": "sitrus-berry",
-        "pct": 1.3
-      },
-      {
-        "name": "wide-lens",
-        "pct": 1.2
+        "pct": 1.4
       },
       {
         "name": "red-card",
         "pct": 1.2
+      },
+      {
+        "name": "wide-lens",
+        "pct": 1.1
       },
       {
         "name": "leftovers",
@@ -3101,7 +3101,7 @@
       },
       {
         "name": "Shadow Sneak",
-        "pct": 95.3
+        "pct": 95.2
       },
       {
         "name": "Swords Dance",
@@ -3109,15 +3109,15 @@
       },
       {
         "name": "Shadow Claw",
-        "pct": 45.2
+        "pct": 45.3
       },
       {
         "name": "Wood Hammer",
-        "pct": 30.7
+        "pct": 30.5
       },
       {
         "name": "Curse",
-        "pct": 22.1
+        "pct": 22.0
       },
       {
         "name": "Trick Room",
@@ -3133,21 +3133,21 @@
       },
       {
         "name": "Destiny Bond",
-        "pct": 3.1
+        "pct": 3.2
       }
     ],
     "natures": [
       {
         "name": "Adamant",
-        "pct": 77.7
+        "pct": 77.4
       },
       {
         "name": "Jolly",
-        "pct": 16.0
+        "pct": 16.1
       },
       {
         "name": "Brave",
-        "pct": 2.7
+        "pct": 2.8
       },
       {
         "name": "Impish",
@@ -4525,19 +4525,19 @@
     ]
   },
   "Lucario": {
-    "usageRank": 6,
+    "usageRank": 7,
     "abilities": [
       {
         "name": "Inner Focus",
-        "pct": 83.8
+        "pct": 83.6
       },
       {
         "name": "Steadfast",
-        "pct": 10.6
+        "pct": 10.7
       },
       {
         "name": "Justified",
-        "pct": 5.6
+        "pct": 5.7
       }
     ],
     "items": [
@@ -4566,11 +4566,7 @@
         "pct": 0.0
       },
       {
-        "name": "expert-belt",
-        "pct": 0.0
-      },
-      {
-        "name": "quick-claw",
+        "name": "leftovers",
         "pct": 0.0
       },
       {
@@ -4578,14 +4574,18 @@
         "pct": 0.0
       },
       {
-        "name": "leftovers",
+        "name": "quick-claw",
+        "pct": 0.0
+      },
+      {
+        "name": "expert-belt",
         "pct": 0.0
       }
     ],
     "moves": [
       {
         "name": "Dark Pulse",
-        "pct": 81.5
+        "pct": 81.4
       },
       {
         "name": "Aura Sphere",
@@ -4593,27 +4593,27 @@
       },
       {
         "name": "Vacuum Wave",
-        "pct": 55.1
+        "pct": 54.6
       },
       {
         "name": "Steel Beam",
-        "pct": 51.1
+        "pct": 50.6
       },
       {
         "name": "Nasty Plot",
-        "pct": 44.5
+        "pct": 44.9
       },
       {
         "name": "Flash Cannon",
-        "pct": 39.2
+        "pct": 39.6
       },
       {
         "name": "Close Combat",
-        "pct": 10.9
+        "pct": 11.0
       },
       {
         "name": "Meteor Mash",
-        "pct": 7.9
+        "pct": 8.0
       },
       {
         "name": "Bullet Punch",
@@ -4627,11 +4627,11 @@
     "natures": [
       {
         "name": "Timid",
-        "pct": 57.1
+        "pct": 57.3
       },
       {
         "name": "Modest",
-        "pct": 30.1
+        "pct": 29.8
       },
       {
         "name": "Jolly",
@@ -4654,15 +4654,15 @@
         "pct": 0.1
       },
       {
-        "name": "Mild",
-        "pct": 0.1
-      },
-      {
         "name": "Rash",
         "pct": 0.1
       },
       {
-        "name": "Lonely",
+        "name": "Mild",
+        "pct": 0.1
+      },
+      {
+        "name": "Naughty",
         "pct": 0.1
       }
     ],
@@ -4712,7 +4712,7 @@
     "moves": [
       {
         "name": "Dark Pulse",
-        "pct": 81.5
+        "pct": 81.4
       },
       {
         "name": "Aura Sphere",
@@ -4720,27 +4720,27 @@
       },
       {
         "name": "Vacuum Wave",
-        "pct": 55.1
+        "pct": 54.6
       },
       {
         "name": "Steel Beam",
-        "pct": 51.1
+        "pct": 50.6
       },
       {
         "name": "Nasty Plot",
-        "pct": 44.5
+        "pct": 44.9
       },
       {
         "name": "Flash Cannon",
-        "pct": 39.2
+        "pct": 39.6
       },
       {
         "name": "Close Combat",
-        "pct": 10.9
+        "pct": 11.0
       },
       {
         "name": "Meteor Mash",
-        "pct": 7.9
+        "pct": 8.0
       },
       {
         "name": "Bullet Punch",
@@ -4768,11 +4768,11 @@
     "natures": [
       {
         "name": "Timid",
-        "pct": 57.1
+        "pct": 57.3
       },
       {
         "name": "Modest",
-        "pct": 30.1
+        "pct": 29.8
       },
       {
         "name": "Jolly",
@@ -4795,15 +4795,15 @@
         "pct": 0.1
       },
       {
-        "name": "Mild",
-        "pct": 0.1
-      },
-      {
         "name": "Rash",
         "pct": 0.1
       },
       {
-        "name": "Lonely",
+        "name": "Mild",
+        "pct": 0.1
+      },
+      {
+        "name": "Naughty",
         "pct": 0.1
       }
     ]
@@ -48803,7 +48803,7 @@
     }
   },
   "Golisopod": {
-    "usageRank": 7,
+    "usageRank": 5,
     "abilities": [
       {
         "name": "Emergency Exit",
@@ -48817,7 +48817,7 @@
       },
       {
         "name": "life-orb",
-        "pct": 0.5
+        "pct": 0.6
       },
       {
         "name": "eject-button",
@@ -48855,57 +48855,57 @@
     "moves": [
       {
         "name": "Sucker Punch",
-        "pct": 66.5
+        "pct": 65.9
       },
       {
         "name": "Leech Life",
-        "pct": 65.4
+        "pct": 65.3
       },
       {
         "name": "Iron Head",
-        "pct": 53.5
+        "pct": 53.7
       },
       {
         "name": "Swords Dance",
-        "pct": 49.7
+        "pct": 49.6
       },
       {
         "name": "Close Combat",
-        "pct": 39.7
+        "pct": 39.8
       },
       {
         "name": "First Impression",
-        "pct": 39.2
+        "pct": 39.5
       },
       {
         "name": "U-turn",
-        "pct": 23.6
+        "pct": 23.8
       },
       {
         "name": "Drill Run",
-        "pct": 23.0
+        "pct": 22.8
       },
       {
         "name": "Aqua Jet",
-        "pct": 14.1
+        "pct": 14.6
       },
       {
         "name": "Payback",
-        "pct": 7.4
+        "pct": 7.3
       }
     ],
     "natures": [
       {
         "name": "Adamant",
-        "pct": 80.3
+        "pct": 80.0
       },
       {
         "name": "Brave",
-        "pct": 13.4
+        "pct": 13.7
       },
       {
         "name": "Jolly",
-        "pct": 2.1
+        "pct": 2.0
       },
       {
         "name": "Careful",
@@ -51724,43 +51724,43 @@
     "moves": [
       {
         "name": "Sucker Punch",
-        "pct": 66.5
+        "pct": 65.9
       },
       {
         "name": "Leech Life",
-        "pct": 65.4
+        "pct": 65.3
       },
       {
         "name": "Iron Head",
-        "pct": 53.5
+        "pct": 53.7
       },
       {
         "name": "Swords Dance",
-        "pct": 49.7
+        "pct": 49.6
       },
       {
         "name": "Close Combat",
-        "pct": 39.7
+        "pct": 39.8
       },
       {
         "name": "First Impression",
-        "pct": 39.2
+        "pct": 39.5
       },
       {
         "name": "U-turn",
-        "pct": 23.6
+        "pct": 23.8
       },
       {
         "name": "Drill Run",
-        "pct": 23.0
+        "pct": 22.8
       },
       {
         "name": "Aqua Jet",
-        "pct": 14.1
+        "pct": 14.6
       },
       {
         "name": "Payback",
-        "pct": 7.4
+        "pct": 7.3
       }
     ],
     "defaultMoves": [
@@ -51780,15 +51780,15 @@
     "natures": [
       {
         "name": "Adamant",
-        "pct": 80.3
+        "pct": 80.0
       },
       {
         "name": "Brave",
-        "pct": 13.4
+        "pct": 13.7
       },
       {
         "name": "Jolly",
-        "pct": 2.1
+        "pct": 2.0
       },
       {
         "name": "Careful",
