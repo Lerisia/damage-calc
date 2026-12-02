@@ -30,8 +30,19 @@ void main() {
     ]) {
       expect(legal, contains(k), reason: k);
     }
-    for (final k in const ['choice-specs', 'choice-band', 'assault-vest', 'eviolite']) {
+    for (final k in const ['eviolite', 'heavy-duty-boots']) {
       expect(legal, isNot(contains(k)), reason: k);
+    }
+  });
+
+  test('v1.3.0 (2026-12-02) items are legal via the manual list until the ROM table lists them', () async {
+    final legal = await allowlist();
+    for (final k in const [
+      'choice-band', 'choice-specs', 'assault-vest', 'weakness-policy',
+      'toxic-orb', 'flame-orb', 'mirror-herb', 'adrenaline-orb',
+      'latiasite', 'latiosite', 'heatranite', 'tatsugirinite',
+    ]) {
+      expect(legal, contains(k), reason: k);
     }
   });
 
@@ -48,7 +59,7 @@ void main() {
     test('answers from the loaded allowlist', () async {
       await loadChampionsItems();
       expect(isChampionsItem('leftovers'), isTrue);
-      expect(isChampionsItem('choice-specs'), isFalse);
+      expect(isChampionsItem('eviolite'), isFalse);
     });
   });
 }

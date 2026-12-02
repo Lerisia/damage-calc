@@ -41,6 +41,26 @@ MASTER_URL = BASE + "masterdata/item.json"
 NAMES_URL = BASE + "rom-txt/usa/itemname.json"
 MIN_PLAUSIBLE = 100
 
+# Items the game already allows but the champout ROM dump does not list
+# yet (masterdata lags the patch by hours). items.json slugs. Same
+# lifecycle as MANUAL_ADDITIONS in apply_champout_learnsets.py: drop an
+# entry once masterdata/item.json carries the id.
+MANUAL_ADDITIONS: frozenset[str] = frozenset({
+    # v1.3.0 (2026-12-02), ROM item ids from rom-txt/usa/itemname.json
+    "choice-band",      # 220
+    "toxic-orb",        # 272
+    "flame-orb",        # 273
+    "choice-specs",     # 297
+    "weakness-policy",  # 639
+    "assault-vest",     # 640
+    "latiasite",        # 684
+    "latiosite",        # 685
+    "adrenaline-orb",   # 846
+    "mirror-herb",      # 1883
+    "heatranite",       # 2567
+    "tatsugirinite",    # 2649
+})
+
 
 def fetch_json(url: str):
     req = urllib.request.Request(url, headers={"User-Agent": "damage-calc/1"})
@@ -74,6 +94,22 @@ def rom_item_names() -> dict[int, str]:
     return out
 
 
+def build_roster(rom: dict[int, str], ours: list[dict], manual: frozenset[str]):
+    """ROM id→name table ∪ manual additions → (items.json slugs, unmatched)."""
+    by_en = {norm(i["nameEn"]): i["name"] for i in ours if i.get("nameEn")}
+    by_slug = {i["name"]: i["name"] for i in ours}
+    matched: set[str] = set()
+    unmatched: list[str] = []
+    for _id, name in sorted(rom.items()):
+        key = by_en.get(norm(name)) or by_slug.get(slug(name))
+        if key:
+            matched.add(key)
+        else:
+            unmatched.append(f"{_id}\t{name}")
+    matched |= {m for m in manual if m in by_slug}
+    return matched, unmatched
+
+
 def main() -> int:
     print(f"fetching {MASTER_URL} + {NAMES_URL} …")
     rom = rom_item_names()
@@ -84,17 +120,7 @@ def main() -> int:
         return 1
 
     ours = json.loads(ITEMS_PATH.read_text(encoding="utf-8"))
-    by_en = {norm(i["nameEn"]): i["name"] for i in ours if i.get("nameEn")}
-    by_slug = {i["name"]: i["name"] for i in ours}
-
-    matched: set[str] = set()
-    unmatched: list[str] = []
-    for _id, name in sorted(rom.items()):
-        key = by_en.get(norm(name)) or by_slug.get(slug(name))
-        if key:
-            matched.add(key)
-        else:
-            unmatched.append(f"{_id}\t{name}")
+    matched, unmatched = build_roster(rom, ours, MANUAL_ADDITIONS)
     if unmatched:
         print(f"WARN {len(unmatched)} ROM items not in assets/items.json (omitted):")
         for u in unmatched:
@@ -103,7 +129,7 @@ def main() -> int:
     payload = {
         "_meta": {
             "source": "projectpokemon/champout masterdata/item.json + "
-                      "rom-txt/usa/itemname.json (ROM)",
+                      "rom-txt/usa/itemname.json (ROM) + MANUAL_ADDITIONS",
             "updatedAt": time.strftime("%Y-%m-%d"),
             "count": len(matched),
         },
