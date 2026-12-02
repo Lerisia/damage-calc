@@ -1634,7 +1634,7 @@
     "type": "rock",
     "category": "physical",
     "power": 75,
-    "accuracy": 90,
+    "accuracy": 95,
     "pp": 10,
     "tags": [
       "custom:has_secondary",
@@ -1686,7 +1686,7 @@
     "type": "normal",
     "category": "status",
     "power": 0,
-    "accuracy": 85,
+    "accuracy": 100,
     "pp": 40,
     "tags": [
       "sound"

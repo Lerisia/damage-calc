@@ -1022,7 +1022,7 @@
     "type": "ice",
     "category": "special",
     "power": 60,
-    "accuracy": 90,
+    "accuracy": 100,
     "pp": 10,
     "tags": [
       "custom:always_crit"
