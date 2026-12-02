@@ -58323,7 +58323,7 @@ if(q!==0)return q
 return B.j.aS(o[3],r[3])},
 $S:65}
 A.xP.prototype={
-G(a){var s=this,r=null,q=A.l(A.f("app.title"),r,r,r,r,B.fT,r,r),p=t.p,o=A.aH(A.a([B.atS,B.aE,A.l(A.f("about.description"),r,r,r,r,r,r,r),B.aE,A.l(A.f("about.subtitle"),r,r,r,r,B.bi,r,r),B.b2,B.atV,A.a5(A.a([B.atQ,A.bP(!1,r,!0,A.l("\ucc38\ud608",r,r,r,r,A.a6(r,r,A.B(a).ax.b,r,B.kw,A.B(a).ax.b,r,r,r,r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r),r,r),r,!0,r,r,r,r,r,r,r,r,r,new A.ac1(s),r,r,r,r,r,r,r)],p),B.n,r,B.k,B.B,0,r),B.alr,B.als,B.b2,A.a5(A.a([A.Wb(B.wQ,A.l(A.f("banner.getAndroid"),r,r,r,r,B.f1,r,r),new A.ac2(s),A.Wc(r,r,r,r,r,r,r,r,r,r,r,B.Q,B.hv,r,r,r,r,B.b6,r,r)),B.a_,A.Wb(B.wT,A.l(A.f("banner.getIos"),r,r,r,r,B.f1,r,r),new A.ac3(s),A.Wc(r,r,r,r,r,r,r,r,r,r,r,B.Q,B.hv,r,r,r,r,B.b6,r,r))],p),B.n,r,B.k,B.m,0,r),B.rT,A.l(A.f("about.support"),r,r,r,r,B.fU,r,r),B.aX,A.cb(r,A.b4h("assets/bmc_button.png",r,B.d6,r,220),B.v,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,new A.ac4(s),r,r,r,r,r,r),B.dc,B.RT,B.aE,A.l(A.f("about.beta"),r,r,r,r,B.arQ,r,r),B.b2,A.l(A.f("about.disclaimer"),r,r,r,r,B.KW,r,r),B.b2,A.l(A.f("sprite.creditTitle"),r,r,r,r,B.nf,r,r),B.bh,A.l(A.f("sprite.creditBody"),r,r,r,r,B.arD,r,r)],p),B.Y,B.k,B.B)
+G(a){var s=this,r=null,q=A.l(A.f("app.title"),r,r,r,r,B.fT,r,r),p=t.p,o=A.aH(A.a([B.atT,B.aE,A.l(A.f("about.description"),r,r,r,r,r,r,r),B.aE,A.l(A.f("about.subtitle"),r,r,r,r,B.bi,r,r),B.b2,B.atV,A.a5(A.a([B.atQ,A.bP(!1,r,!0,A.l("\ucc38\ud608",r,r,r,r,A.a6(r,r,A.B(a).ax.b,r,B.kw,A.B(a).ax.b,r,r,r,r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r),r,r),r,!0,r,r,r,r,r,r,r,r,r,new A.ac1(s),r,r,r,r,r,r,r)],p),B.n,r,B.k,B.B,0,r),B.alr,B.als,B.b2,A.a5(A.a([A.Wb(B.wQ,A.l(A.f("banner.getAndroid"),r,r,r,r,B.f1,r,r),new A.ac2(s),A.Wc(r,r,r,r,r,r,r,r,r,r,r,B.Q,B.hv,r,r,r,r,B.b6,r,r)),B.a_,A.Wb(B.wT,A.l(A.f("banner.getIos"),r,r,r,r,B.f1,r,r),new A.ac3(s),A.Wc(r,r,r,r,r,r,r,r,r,r,r,B.Q,B.hv,r,r,r,r,B.b6,r,r))],p),B.n,r,B.k,B.m,0,r),B.rT,A.l(A.f("about.support"),r,r,r,r,B.fU,r,r),B.aX,A.cb(r,A.b4h("assets/bmc_button.png",r,B.d6,r,220),B.v,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,new A.ac4(s),r,r,r,r,r,r),B.dc,B.RT,B.aE,A.l(A.f("about.beta"),r,r,r,r,B.arQ,r,r),B.b2,A.l(A.f("about.disclaimer"),r,r,r,r,B.KW,r,r),B.b2,A.l(A.f("sprite.creditTitle"),r,r,r,r,B.nf,r,r),B.bh,A.l(A.f("sprite.creditBody"),r,r,r,r,B.arD,r,r)],p),B.Y,B.k,B.B)
 return A.dL(A.a([A.bT(A.l(A.f("action.close"),r,r,r,r,r,r,r),r,r,new A.ac5(a),r,r)],p),r,o,r,!1,q,r)}}
 A.ac1.prototype={
 $0(){window.location.assign("https://www.youtube.com/channel/UCosEFmvzPgbzLWZhKYE4fkw")
@@ -58882,7 +58882,7 @@ g=r.goW()
 r=m.X0(r)
 p=m.f
 q=t.p
-p=A.a([A.hy(B.M,A.l(g+r+" \u2192 "+p.goW()+m.X0(p),l,l,l,l,B.il,l,l),B.c_),B.cr,A.a5(A.a([new A.DX(m.e,l),B.atT,new A.DX(m.f,l)],q),B.n,l,B.eO,B.m,0,l),B.bh,A.l("HP "+f+"/"+h+" | "+A.f("section.physBulk")+" "+o.a+" | "+A.f("section.specBulk")+" "+o.b,l,l,l,l,A.a6(l,l,B.a6,l,l,l,l,l,l,l,l,14,l,l,l,l,l,!0,l,l,l,l,l,l,l,l),B.X,l),B.b2,A.a5(A.a([m.WO(A.f("damage.reflect"),m.f.R8,new A.aF2(m)),B.anT,m.WO(A.f("damage.lightScreen"),m.f.RG,new A.aF3(m))],q),B.n,l,B.eO,B.m,0,l),B.b2],q)
+p=A.a([A.hy(B.M,A.l(g+r+" \u2192 "+p.goW()+m.X0(p),l,l,l,l,B.il,l,l),B.c_),B.cr,A.a5(A.a([new A.DX(m.e,l),B.atS,new A.DX(m.f,l)],q),B.n,l,B.eO,B.m,0,l),B.bh,A.l("HP "+f+"/"+h+" | "+A.f("section.physBulk")+" "+o.a+" | "+A.f("section.specBulk")+" "+o.b,l,l,l,l,A.a6(l,l,B.a6,l,l,l,l,l,l,l,l,14,l,l,l,l,l,!0,l,l,l,l,l,l,l,l),B.X,l),B.b2,A.a5(A.a([m.WO(A.f("damage.reflect"),m.f.R8,new A.aF2(m)),B.anT,m.WO(A.f("damage.lightScreen"),m.f.RG,new A.aF3(m))],q),B.n,l,B.eO,B.m,0,l),B.b2],q)
 for(g=k.b,n=0;n<4;++n)p.push(m.ajL(n,o,j,g,i))
 return A.bg(l,A.aH(A.a([A.a8(A.f_(A.aH(p,B.ai,B.k,B.m),l,B.v,B.Sk,l,B.R),1),new A.ep(m.ajP(f,h),l)],q),B.ai,B.k,B.m),B.r,s.fx,l,l,l,l,l,B.j7,l)},
 ajL(b6,b7,b8,b9,c0){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1=this,b2=null,b3="damage.physical",b4="damage.special",b5=b1.e.cy[b6]
@@ -132288,8 +132288,8 @@ B.asF=new A.C(!0,B.w,null,".AppleSystemUIFont",null,null,null,null,null,null,nul
 B.apz=new A.C(!0,B.w,null,".AppleSystemUIFont",null,null,null,null,null,null,null,null,null,null,null,null,null,B.p,null,null,null,"blackRedwoodCity labelSmall",null,null,null,null)
 B.atP=new A.f3(B.arq,B.aqh,B.arr,B.arW,B.apZ,B.aq6,B.aqC,B.arP,B.aqQ,B.asl,B.aps,B.apK,B.asi,B.asF,B.apz)
 B.atQ=new A.eQ("Design review  ",null,null,null,null,null,null,null,null,null)
-B.atS=new A.eQ("v1.17.1",null,null,null,null,null,null,null,null,null)
-B.atT=new A.eQ("  \u2192  ",null,B.KW,null,null,null,null,null,null,null)
+B.atS=new A.eQ("  \u2192  ",null,B.KW,null,null,null,null,null,null,null)
+B.atT=new A.eQ("v1.18.0",null,null,null,null,null,null,null,null,null)
 B.atU=new A.eQ("\ud83c\udf10",null,null,null,null,null,null,null,null,null)
 B.atV=new A.eQ("By  Elyss",null,null,null,null,null,null,null,null,null)
 B.arl=new A.C(!0,B.u,null,null,null,null,18,B.E,null,1.5,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
