@@ -1,0 +1,37 @@
+{
+  "_meta": {
+    "purpose": "Day-one Champions entrants: species playable in the game but not yet ranked by the statistics sources. isInChampions() honours this list in both formats; it supplies NO usage data. tools/prune_champions_pending.py drops a species once both usage tables rank it.",
+    "source": "Pokémon Champions v1.3.0 ROM text (projectpokemon/champout rom-txt zkn_form_syn) + user confirmation they are playable, 2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  "species": [
+    "Grumpig",
+    "Flygon",
+    "Zangoose",
+    "Seviper",
+    "Kecleon",
+    "Regirock",
+    "Regice",
+    "Registeel",
+    "Latias",
+    "Latios",
+    "Mega Latias",
+    "Mega Latios",
+    "Porygon-Z",
+    "Heatran",
+    "Mega Heatran",
+    "Regigigas",
+    "Cryogonal",
+    "Cobalion",
+    "Terrakion",
+    "Virizion",
+    "Regieleki",
+    "Regidrago",
+    "Dondozo",
+    "Tatsugiri",
+    "Mega Tatsugiri",
+    "Flamigo",
+    "Grafaiai",
+    "Greninja (Battle Bond)"
+  ]
+}

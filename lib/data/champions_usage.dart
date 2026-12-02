@@ -117,6 +117,28 @@ final Map<ChampionsFormat, Map<String, ChampionsUsageEntry>> _caches = {};
 final Map<ChampionsFormat, Future<Map<String, ChampionsUsageEntry>>> _loading =
     {};
 
+/// Day-one entrants — see `assets/champions_pending.json`. On a patch
+/// day the new Pokémon are playable hours before any statistics site
+/// ranks them, so the roster test [isInChampions] honours this list in
+/// both formats. It never supplies usage data ([championsUsageFor]
+/// stays null → defaults), and `tools/prune_champions_pending.py`
+/// drops a species once both usage tables carry it, so statistics
+/// remain the source of truth for everything but bare presence.
+/// Loaded alongside the first usage table; empty until then.
+Set<String> _pending = const {};
+Future<void>? _pendingLoading;
+
+Future<void> _loadPending() async {
+  try {
+    final raw = json.decode(
+        await rootBundle.loadString('assets/champions_pending.json'));
+    final list = (raw as Map<String, dynamic>)['species'];
+    _pending = list is List ? list.cast<String>().toSet() : const {};
+  } catch (_) {
+    _pending = const {};
+  }
+}
+
 String _assetPathFor(ChampionsFormat format) =>
     format == ChampionsFormat.doubles
         ? 'assets/champions_usage_doubles.json'
@@ -139,6 +161,7 @@ Future<Map<String, ChampionsUsageEntry>> loadChampionsUsage({
 
 Future<Map<String, ChampionsUsageEntry>> _doLoad(
     ChampionsFormat format) async {
+  await (_pendingLoading ??= _loadPending());
   try {
     final jsonString = await rootBundle.loadString(_assetPathFor(format));
     final raw = json.decode(jsonString) as Map<String, dynamic>;
@@ -211,7 +234,10 @@ bool isInChampions(String pokemonName, {ChampionsFormat? format}) {
   final c = _caches[format ?? _currentFormat()];
   if (c == null) return false;
   if (c.containsKey(pokemonName)) return true;
-  return c.containsKey(_stripFormSuffix(pokemonName));
+  final base = _stripFormSuffix(pokemonName);
+  if (c.containsKey(base)) return true;
+  // Day-one entrants without statistics yet (both formats).
+  return _pending.contains(pokemonName) || _pending.contains(base);
 }
 
 /// "Morpeko (Hangry Mode)" → "Morpeko". Returns [name] unchanged

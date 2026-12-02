@@ -59,7 +59,8 @@ if git diff --quiet assets/champions_usage_doubles.json; then
   echo "No change — done."
   exit 0
 fi
-git add assets/champions_usage_doubles.json
+python3 tools/prune_champions_pending.py
+git add assets/champions_usage_doubles.json assets/champions_pending.json
 git -c user.email="cron@home" -c user.name="home-cron" \
   commit -m "chore(data): doubles refresh from pokedb ($(date -u +%Y-%m-%d))"
 git push origin main
