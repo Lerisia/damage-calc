@@ -38,6 +38,9 @@ void main() {
           'Mega Meganium', 'meganium'),
       ('Aegislash form → base', 'aegislash-blade', 'aegislash'),
       ('Deoxys form → base', 'deoxys-attack', 'deoxys'),
+      // Battle Bond Greninja has its own Showdown learnset key.
+      ('Greninja Battle Bond form → own key', 'Greninja (Battle Bond)',
+          'greninjabond'),
     ];
     for (final c in cases) {
       test(c.$1, () {

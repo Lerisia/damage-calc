@@ -81,6 +81,7 @@ SPECIAL_FORMS: dict[str, str] = {
     "0479-03": "Frost Rotom",
     "0479-04": "Fan Rotom",
     "0479-05": "Mow Rotom",
+    "0658-01": "Greninja (Battle Bond)",   # Champions 1.3.0; ROM form 1
     "0503-01": "Hisuian Samurott",
     "0571-01": "Hisuian Zoroark",
     "0618-01": "Galarian Stunfisk",

@@ -53,6 +53,10 @@ const Map<String, String> _spriteKeyOverrides = {
   // separate). Our "(Core Form)" entry refers to the core variant
   // but Showdown serves a single default sprite for both.
   'Minior (Core Form)': 'minior',
+  // The heuristic would say greninja-battlebond; Showdown serves
+  // gen5 / dex / home under greninja-bond (no animated sprite —
+  // those fall back to the base species).
+  'Greninja (Battle Bond)': 'greninja-bond',
 };
 
 /// Words that mean "this is a forme" and carry no info themselves —

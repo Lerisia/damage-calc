@@ -82,6 +82,10 @@ NAME_OVERRIDES: dict[str, str] = {
     "Basculegion-F": "basculegionf",
     "Indeedee-M": "indeedee",
     "Indeedee-F": "indeedeef",
+    # Champions 1.3.0: Battle Bond Greninja (PKHeX form name after the
+    # dash, as in "Tauros-Paldea Combat"). Showdown key: greninjabond.
+    "Greninja-Battle Bond": "greninjabond",
+    "Greninja-Bond": "greninjabond",
     # Other format anomalies
     "Floette-Eternal": "floetteeternal",
     "Nidoran-M": "nidoranm",

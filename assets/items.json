@@ -3231,5 +3231,12 @@
     "nameJa": "しめつけバンド",
     "held": true,
     "nameEn": "Binding Band"
+  },
+  {
+    "name": "adrenaline-orb",
+    "nameKo": "주눅구슬",
+    "nameJa": "ビビリだま",
+    "held": true,
+    "nameEn": "Adrenaline Orb"
   }
 ]
