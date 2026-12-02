@@ -29,7 +29,7 @@
   {
     "name": "Fire Mane",
     "nameKo": "불꽃의갈기",
-    "nameJa": "Fire Mane",
+    "nameJa": "ほのおのたてがみ",
     "nameEn": "Fire Mane",
     "descJa": "ほのおタイプの技の威力が1.5倍になる。",
     "descKo": "불꽃 타입 기술의 위력이 1.5배가 된다.",
@@ -38,7 +38,7 @@
   {
     "name": "Eelevate",
     "nameKo": "천정부지",
-    "nameJa": "Eelevate",
+    "nameJa": "うなぎのぼり",
     "nameEn": "Eelevate",
     "descJa": "地面にいないことになり じめんタイプのわざ まきびし どくびし ねばねばネット状態が効かない。攻撃で相手を倒すと 自分の最も高い能力が1段階上がる。",
     "descEn": "The Pokémon floats off the ground, making it immune to Ground-type moves, as well as the Spikes, Toxic Spikes, and Sticky Web statuses. When the Pokémon knocks out a target with an attack, its highest stat is boosted by 1 stage.",
@@ -589,9 +589,9 @@
     "nameKo": "독폭주",
     "nameJa": "どくぼうそう",
     "nameEn": "Toxic Boost",
-    "descKo": "독 상태가 되었을 때 물리 기술의 위력이 올라간다.",
-    "descEn": "Powers up physical moves when the Pokémon is poisoned.",
-    "descJa": "どく状態に　なったとき 物理技の　威力が　上がる。"
+    "descKo": "독, 맹독 상태일 때 물리 기술의 위력이 2배가 된다.",
+    "descEn": "Doubles the power of the Pokémon's physical moves if the Pokémon is poisoned or badly poisoned.",
+    "descJa": "どく　もうどく状態の時 物理技の威力が２倍になる。"
   },
   {
     "name": "Rock Head",
@@ -1819,9 +1819,9 @@
     "nameKo": "유대변화",
     "nameJa": "きずなへんげ",
     "nameEn": "Battle Bond",
-    "descKo": "상대를 쓰러뜨리면 트레이너와의 유대감이 깊어져서 지우개굴닌자로 변한다. 물수리검이 강해진다.",
-    "descEn": "When the Pokémon knocks out a target, its bond with its Trainer is strengthened, and its Attack, Sp. Atk, and Speed stats are boosted.",
-    "descJa": "相手を　倒すと　トレーナーとの キズナが　深まり　サトシゲッコウガに 変化する。みずしゅりけんが　強くなる。"
+    "descKo": "공격으로 상대를 쓰러뜨리면 공격, 특수공격, 스피드가 1단계 올라간다. 배틀 중 한 번만 발동한다.",
+    "descEn": "When the Pokémon knocks out a target with an attack, its Attack, Sp. Atk, and Speed stats are boosted by 1 stage. This Ability is triggered only once per battle.",
+    "descJa": "攻撃で相手を倒すと 攻撃　特攻　素早さが１段階上がる。 １回の戦闘で１度しか発動しない。"
   },
   {
     "name": "Limber",
@@ -2953,5 +2953,14 @@
     "descEn": "Halves the damage the Pokémon takes from contact moves.",
     "descKo": "접촉하는 기술로 받는 데미지가 절반이 된다.",
     "descJa": "接触する　技で　受ける　ダメージが　半分に　なる。"
+  },
+  {
+    "name": "Special Order",
+    "nameKo": "특상",
+    "nameJa": "とくじょう",
+    "nameEn": "Special Order",
+    "descKo": "등장 시 특수공격이 1단계 올라간다.",
+    "descEn": "When the Pokémon enters a battle, its Sp. Atk stat is boosted by 1 stage.",
+    "descJa": "登場した時　特攻が１段階上がる。"
   }
 ]
