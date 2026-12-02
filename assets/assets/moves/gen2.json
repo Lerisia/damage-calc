@@ -6,7 +6,7 @@
     "type": "steel",
     "category": "physical",
     "power": 70,
-    "accuracy": 90,
+    "accuracy": 100,
     "pp": 25,
     "tags": [
       "contact",

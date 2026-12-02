@@ -91,7 +91,7 @@
     "type": "steel",
     "category": "status",
     "power": 0,
-    "accuracy": 85,
+    "accuracy": 100,
     "pp": 40,
     "tags": [
       "sound"
