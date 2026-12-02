@@ -314,8 +314,10 @@ void main() {
     });
 
     test('Toxic Boost boosts physical power when poisoned only', () {
-      // Routed through bpMods (powerModifier) per Showdown.
-      expect(getAbilityEffect('Toxic Boost', move: physicalNormal, status: StatusCondition.poison).powerModifier, equals(1.5));
+      // Routed through bpMods (powerModifier) per Showdown. Champions
+      // 1.3.0 doubles the power (ROM ability text); main series is ×1.5.
+      expect(getAbilityEffect('Toxic Boost', move: physicalNormal, status: StatusCondition.poison).powerModifier, equals(2.0));
+      expect(getAbilityEffect('Toxic Boost', move: physicalNormal, status: StatusCondition.badlyPoisoned).powerModifier, equals(2.0));
       expect(getAbilityEffect('Toxic Boost', move: physicalNormal, status: StatusCondition.burn).powerModifier, equals(1.0));
       // Special move under Toxic Boost does NOT get the boost.
       expect(getAbilityEffect('Toxic Boost', move: specialFire, status: StatusCondition.poison).powerModifier, equals(1.0));
