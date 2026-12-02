@@ -103,6 +103,9 @@ NAME_OVERRIDES: dict[str, str] = {
     # dash, as in "Tauros-Paldea Combat"). Showdown key: greninjabond.
     "Greninja-Battle Bond": "greninjabond",
     "Greninja-Bond": "greninjabond",
+    # champout's 1.3.0 dump actually prints it as "Greninja-Ash" (PKHeX
+    # form 1 = Ash-Greninja); same learnset as the base form in the ROM.
+    "Greninja-Ash": "greninjabond",
     # Other format anomalies
     "Floette-Eternal": "floetteeternal",
     "Nidoran-M": "nidoranm",

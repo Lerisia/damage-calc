@@ -22,6 +22,7 @@ class ToShowdownKey(unittest.TestCase):
         # ("Tauros-Paldea Combat"); Showdown's key is greninjabond.
         self.assertEqual(a.to_showdown_key("Greninja-Battle Bond"), "greninjabond")
         self.assertEqual(a.to_showdown_key("Greninja-Bond"), "greninjabond")
+        self.assertEqual(a.to_showdown_key("Greninja-Ash"), "greninjabond")
 
 
 if __name__ == "__main__":
