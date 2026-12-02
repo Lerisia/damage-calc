@@ -345,14 +345,21 @@ AbilityEffect getAbilityEffect(String abilityName, {
               statModifiers: AbilityStatModifiers(attack: kMajorStatBoost))
           : _defaultEffect;
     case 'Toxic Boost':
-      // Showdown routes Toxic Boost through bpMods (×1.5 base power
-      // for physical moves while the user is poisoned), not through
-      // the Atk stat chain. Match the rounding order bit-for-bit.
+      // Showdown routes Toxic Boost through bpMods (base power for
+      // physical moves while the user is poisoned), not through the
+      // Atk stat chain. Match the rounding order bit-for-bit.
+      //
+      // Pokémon Champions 1.3.0 (2026-12-02) doubles the power: the ROM
+      // ability text (champout rom-txt/usa tokuseiinfo_syn
+      // TOKUSEIINFO_SYN_137) reads "Doubles the power of the Pokémon's
+      // physical moves if the Pokémon is poisoned or badly poisoned",
+      // while the main series (and @smogon/calc) use ×1.5. This
+      // calculator targets Champions, so ×2.
       return (move != null &&
               move.category == MoveCategory.physical &&
               (status == StatusCondition.poison ||
                status == StatusCondition.badlyPoisoned))
-          ? const AbilityEffect(powerModifier: kMajorPowerBoost)
+          ? const AbilityEffect(powerModifier: kDoublePower)
           : _defaultEffect;
     case 'Flare Boost':
       // Flare Boost: bpMods ×1.5 for special moves while burned.
