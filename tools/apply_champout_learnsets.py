@@ -50,6 +50,23 @@ MANUAL_REMOVALS: dict[str, frozenset[str]] = {
 MANUAL_ADDITIONS: dict[str, frozenset[str]] = {
     # M-C: Inteleon gained Focus Energy.
     "inteleon": frozenset({"focusenergy"}),
+    # v1.3.0 (2026-12-02) movepool additions, verbatim from the official
+    # patch notes (serebii.net/pokemonchampions/patch.shtml). Drop once
+    # champout's parse carries them.
+    **{k: frozenset({"psychup"}) for k in (
+        "alakazam", "starmie", "mrmime", "mawile", "altaria", "castform",
+        "absol", "roserade", "weavile", "rotom", "rotomheat", "rotomwash",
+        "rotomfrost", "rotomfan", "rotommow", "liepard", "musharna",
+        "audino", "cofagrigus", "slurpuff", "drampa", "annihilape",
+    )},
+    "emboar": frozenset({"slackoff"}),
+    "beedrill": frozenset({"roost"}),
+    "hydreigon": frozenset({"roost"}),
+    "emolga": frozenset({"tailwind"}),
+    "umbreon": frozenset({"wonderroom", "playrough"}),
+    **{k: frozenset({"playrough"}) for k in (
+        "vaporeon", "jolteon", "flareon", "espeon", "leafeon", "glaceon",
+    )},
 }
 CHAMPOUT_URL = (
     "https://raw.githubusercontent.com/projectpokemon/champout/main/"
