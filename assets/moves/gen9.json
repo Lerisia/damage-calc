@@ -454,7 +454,7 @@
     "type": "steel",
     "category": "special",
     "power": 120,
-    "accuracy": 100,
+    "accuracy": 95,
     "pp": 5,
     "tags": [
       "custom:spread"
@@ -736,7 +736,7 @@
     "type": "grass",
     "category": "special",
     "power": 60,
-    "accuracy": 85,
+    "accuracy": 90,
     "pp": 10,
     "tags": [
       "custom:has_secondary",
