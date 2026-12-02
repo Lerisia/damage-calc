@@ -58352,7 +58352,7 @@ if(q!==0)return q
 return B.j.aS(o[3],r[3])},
 $S:65}
 A.xP.prototype={
-G(a){var s=this,r=null,q=A.l(A.f("app.title"),r,r,r,r,B.fT,r,r),p=t.p,o=A.aH(A.a([B.atS,B.aE,A.l(A.f("about.description"),r,r,r,r,r,r,r),B.aE,A.l(A.f("about.subtitle"),r,r,r,r,B.bi,r,r),B.b2,B.atV,A.a5(A.a([B.atQ,A.bP(!1,r,!0,A.l("\ucc38\ud608",r,r,r,r,A.a6(r,r,A.B(a).ax.b,r,B.kw,A.B(a).ax.b,r,r,r,r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r),r,r),r,!0,r,r,r,r,r,r,r,r,r,new A.ac2(s),r,r,r,r,r,r,r)],p),B.n,r,B.k,B.B,0,r),B.alr,B.als,B.b2,A.a5(A.a([A.Wb(B.wQ,A.l(A.f("banner.getAndroid"),r,r,r,r,B.f1,r,r),new A.ac3(s),A.Wc(r,r,r,r,r,r,r,r,r,r,r,B.Q,B.hv,r,r,r,r,B.b6,r,r)),B.a_,A.Wb(B.wT,A.l(A.f("banner.getIos"),r,r,r,r,B.f1,r,r),new A.ac4(s),A.Wc(r,r,r,r,r,r,r,r,r,r,r,B.Q,B.hv,r,r,r,r,B.b6,r,r))],p),B.n,r,B.k,B.m,0,r),B.rT,A.l(A.f("about.support"),r,r,r,r,B.fU,r,r),B.aX,A.cb(r,A.b4j("assets/bmc_button.png",r,B.d6,r,220),B.v,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,new A.ac5(s),r,r,r,r,r,r),B.dc,B.RT,B.aE,A.l(A.f("about.beta"),r,r,r,r,B.arQ,r,r),B.b2,A.l(A.f("about.disclaimer"),r,r,r,r,B.KW,r,r),B.b2,A.l(A.f("sprite.creditTitle"),r,r,r,r,B.nf,r,r),B.bh,A.l(A.f("sprite.creditBody"),r,r,r,r,B.arD,r,r)],p),B.Y,B.k,B.B)
+G(a){var s=this,r=null,q=A.l(A.f("app.title"),r,r,r,r,B.fT,r,r),p=t.p,o=A.aH(A.a([B.atQ,B.aE,A.l(A.f("about.description"),r,r,r,r,r,r,r),B.aE,A.l(A.f("about.subtitle"),r,r,r,r,B.bi,r,r),B.b2,B.atV,A.a5(A.a([B.atR,A.bP(!1,r,!0,A.l("\ucc38\ud608",r,r,r,r,A.a6(r,r,A.B(a).ax.b,r,B.kw,A.B(a).ax.b,r,r,r,r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r),r,r),r,!0,r,r,r,r,r,r,r,r,r,new A.ac2(s),r,r,r,r,r,r,r)],p),B.n,r,B.k,B.B,0,r),B.alr,B.als,B.b2,A.a5(A.a([A.Wb(B.wQ,A.l(A.f("banner.getAndroid"),r,r,r,r,B.f1,r,r),new A.ac3(s),A.Wc(r,r,r,r,r,r,r,r,r,r,r,B.Q,B.hv,r,r,r,r,B.b6,r,r)),B.a_,A.Wb(B.wT,A.l(A.f("banner.getIos"),r,r,r,r,B.f1,r,r),new A.ac4(s),A.Wc(r,r,r,r,r,r,r,r,r,r,r,B.Q,B.hv,r,r,r,r,B.b6,r,r))],p),B.n,r,B.k,B.m,0,r),B.rT,A.l(A.f("about.support"),r,r,r,r,B.fU,r,r),B.aX,A.cb(r,A.b4j("assets/bmc_button.png",r,B.d6,r,220),B.v,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,new A.ac5(s),r,r,r,r,r,r),B.dc,B.RT,B.aE,A.l(A.f("about.beta"),r,r,r,r,B.arQ,r,r),B.b2,A.l(A.f("about.disclaimer"),r,r,r,r,B.KW,r,r),B.b2,A.l(A.f("sprite.creditTitle"),r,r,r,r,B.nf,r,r),B.bh,A.l(A.f("sprite.creditBody"),r,r,r,r,B.arD,r,r)],p),B.Y,B.k,B.B)
 return A.dL(A.a([A.bT(A.l(A.f("action.close"),r,r,r,r,r,r,r),r,r,new A.ac6(a),r,r)],p),r,o,r,!1,q,r)}}
 A.ac2.prototype={
 $0(){window.location.assign("https://www.youtube.com/channel/UCosEFmvzPgbzLWZhKYE4fkw")
@@ -131420,8 +131420,8 @@ B.aj7=new A.Wg(1,"rootOverlay")
 B.UX=new A.bO(B.fs,14,null,null,null)
 B.aj8=new A.a9(B.hw,B.UX,null)
 B.bi=new A.C(!0,null,null,null,null,null,13,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.atR=new A.eQ("~",null,B.bi,null,null,null,null,null,null,null)
-B.ET=new A.a9(B.di,B.atR,null)
+B.atS=new A.eQ("~",null,B.bi,null,null,null,null,null,null,null)
+B.ET=new A.a9(B.di,B.atS,null)
 B.EU=new A.a9(B.eH,B.iL,null)
 B.r9=new A.vl(null)
 B.c2=new A.Wn(0,"fill")
@@ -132316,8 +132316,8 @@ B.asi=new A.C(!0,B.aI,null,".AppleSystemUIFont",null,null,null,null,null,null,nu
 B.asF=new A.C(!0,B.w,null,".AppleSystemUIFont",null,null,null,null,null,null,null,null,null,null,null,null,null,B.p,null,null,null,"blackRedwoodCity labelMedium",null,null,null,null)
 B.apz=new A.C(!0,B.w,null,".AppleSystemUIFont",null,null,null,null,null,null,null,null,null,null,null,null,null,B.p,null,null,null,"blackRedwoodCity labelSmall",null,null,null,null)
 B.atP=new A.f3(B.arq,B.aqh,B.arr,B.arW,B.apZ,B.aq6,B.aqC,B.arP,B.aqQ,B.asl,B.aps,B.apK,B.asi,B.asF,B.apz)
-B.atQ=new A.eQ("Design review  ",null,null,null,null,null,null,null,null,null)
-B.atS=new A.eQ("v1.18.1",null,null,null,null,null,null,null,null,null)
+B.atQ=new A.eQ("v1.18.2",null,null,null,null,null,null,null,null,null)
+B.atR=new A.eQ("Design review  ",null,null,null,null,null,null,null,null,null)
 B.atT=new A.eQ("  \u2192  ",null,B.KW,null,null,null,null,null,null,null)
 B.atU=new A.eQ("\ud83c\udf10",null,null,null,null,null,null,null,null,null)
 B.atV=new A.eQ("By  Elyss",null,null,null,null,null,null,null,null,null)

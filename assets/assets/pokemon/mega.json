@@ -2585,7 +2585,9 @@
       "spDefense": 141,
       "speed": 67
     },
-    "abilities": [],
+    "abilities": [
+      "Water Compaction"
+    ],
     "weight": 570.0,
     "height": 2.8,
     "dexNumber": 485,
@@ -2877,7 +2879,9 @@
       "spDefense": 125,
       "speed": 92
     },
-    "abilities": [],
+    "abilities": [
+      "Special Order"
+    ],
     "weight": 24.0,
     "height": 0.6,
     "dexNumber": 978,
