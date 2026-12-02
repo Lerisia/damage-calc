@@ -1698,5 +1698,30 @@
     "nameEn": "Morpeko (Hangry Mode)",
     "formChange": "battle",
     "baseSpecies": "Morpeko"
+  },
+  {
+    "dexNumber": 658,
+    "formId": 10116,
+    "name": "Greninja (Battle Bond)",
+    "nameKo": "개굴닌자 (유대변화)",
+    "nameJa": "ゲッコウガ",
+    "type1": "water",
+    "type2": "dark",
+    "baseStats": {
+      "hp": 72,
+      "attack": 95,
+      "defense": 67,
+      "spAttack": 103,
+      "spDefense": 71,
+      "speed": 122
+    },
+    "abilities": [
+      "Battle Bond"
+    ],
+    "weight": 40.0,
+    "height": 1.5,
+    "finalEvo": true,
+    "genderRate": 1,
+    "nameEn": "Greninja (Battle Bond)"
   }
 ]

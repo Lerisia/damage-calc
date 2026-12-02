@@ -32,6 +32,14 @@ void main() {
     });
   });
 
+  group('spriteKeyFor — one-off overrides', () {
+    test('Greninja (Battle Bond) is greninja-bond on Showdown', () {
+      // The heuristic would build "greninja-battlebond"; Showdown
+      // serves gen5/dex/home sprites under "greninja-bond".
+      expect(spriteKeyFor('Greninja (Battle Bond)'), 'greninja-bond');
+    });
+  });
+
   group('spriteKeyFor — Mega and Primal forms', () {
     test('Mega <Species>', () {
       expect(spriteKeyFor('Mega Abomasnow'), 'abomasnow-mega');

@@ -174,6 +174,8 @@ String? _baseFormId(String name) {
     'Thundurus (Therian Forme)': 'thundurustherian',
     'Landorus (Therian Forme)': 'landorustherian',
     'Enamorus (Therian Forme)': 'enamorustherian',
+    // Champions 1.3.0 form: Showdown keeps a separate learnset for it.
+    'Greninja (Battle Bond)': 'greninjabond',
   };
   if (parenthesizedForms.containsKey(name)) return parenthesizedForms[name];
 

@@ -114,6 +114,10 @@ SLUG_TO_NAME: dict[str, str] = {
     "indeedee-female":      "Indeedee (Female)",
     "toxtricity-low-key":   "Toxtricity (Low Key Form)",   # seen live 2026-09-10
     "floette-eternal":      "Floette (Eternal Flower)",    # Champions only has the Eternal Flower one
+    # Champions 1.3.0 (2026-12-02). Shares dexNo 658 with Greninja, so
+    # without this its stats would land under the base key. Slug
+    # follows the site's PokéAPI-style pattern; confirm in the log.
+    "greninja-battle-bond": "Greninja (Battle Bond)",
 }
 
 # Base species whose slug happens to contain a hyphen. Anything else
