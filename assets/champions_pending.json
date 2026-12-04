@@ -4,34 +4,5 @@
     "source": "Pokémon Champions v1.3.0 ROM text (projectpokemon/champout rom-txt zkn_form_syn) + user confirmation they are playable, 2026-12-02",
     "updatedAt": "2026-12-02"
   },
-  "species": [
-    "Grumpig",
-    "Flygon",
-    "Zangoose",
-    "Seviper",
-    "Kecleon",
-    "Regirock",
-    "Regice",
-    "Registeel",
-    "Latias",
-    "Latios",
-    "Mega Latias",
-    "Mega Latios",
-    "Porygon-Z",
-    "Heatran",
-    "Mega Heatran",
-    "Regigigas",
-    "Cryogonal",
-    "Cobalion",
-    "Terrakion",
-    "Virizion",
-    "Regieleki",
-    "Regidrago",
-    "Dondozo",
-    "Tatsugiri",
-    "Mega Tatsugiri",
-    "Flamigo",
-    "Grafaiai",
-    "Greninja (Battle Bond)"
-  ]
+  "species": []
 }
