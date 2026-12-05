@@ -38348,7 +38348,7 @@ $iVa:1}
 A.b03.prototype={
 $1(a){var s=A.e4().b
 s=s==null?null:s.canvasKitBaseUrl
-return(s==null?"https://www.gstatic.com/flutter-canvaskit/4d35714800b9266b6693a58e1225ecd7e9e45ed7/":s)+a},
+return(s==null?"https://www.gstatic.com/flutter-canvaskit/243fd893673d44defeb76ee3f6d310a5f386b419/":s)+a},
 $S:13}
 A.Sb.prototype={
 l(){if(this.b)return
