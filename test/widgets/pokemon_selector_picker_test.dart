@@ -90,6 +90,31 @@ void main() {
     expect(find.byKey(ValueKey('search_picker_recent_$next')), findsOneWidget);
   });
 
+  testWidgets('the selected species\' forms follow it even when ranked themselves (Greninja)',
+      (tester) async {
+    await pumpSelector(tester, initial: 'Greninja');
+    bool isOwn(Pokemon p) =>
+        p.name == 'Greninja' || p.allBaseSpecies.contains('Greninja');
+    final next = (await tester.runAsync(loadPokedex))!
+        .where((p) => !isOwn(p) && championsUsageFor(p.name)?.usageRank != null)
+        .reduce((a, b) => championsUsageFor(a.name)!.usageRank! <=
+                championsUsageFor(b.name)!.usageRank!
+            ? a
+            : b)
+        .name;
+    await tester.tap(find.byType(PokemonSelector));
+    await tester.pumpAndSettle();
+    double top(String name) =>
+        tester.getTopLeft(find.byKey(ValueKey('search_picker_item_$name'))).dy;
+    // Battle Bond Greninja has a usage rank of its own, yet it sits
+    // under Greninja with Mega Greninja — the Mega-slot pairing the
+    // user asked for (2026-12-08), ahead of the best other species.
+    expect(top('Greninja'), lessThan(top('Mega Greninja')));
+    expect(top('Greninja'), lessThan(top('Greninja (Battle Bond)')));
+    expect(top('Mega Greninja'), lessThan(top(next)));
+    expect(top('Greninja (Battle Bond)'), lessThan(top(next)));
+  });
+
   testWidgets('an empty slot shows the hint and still opens', (tester) async {
     await pumpSelector(tester, initial: null);
     await tester.tap(find.byType(PokemonSelector));

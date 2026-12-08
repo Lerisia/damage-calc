@@ -1,4 +1,5 @@
 import 'dart:convert';
+import 'package:flutter/foundation.dart' show visibleForTesting;
 import 'package:flutter/services.dart';
 import '../models/stats.dart';
 import '../controllers/champions_format_controller.dart';
@@ -127,6 +128,16 @@ final Map<ChampionsFormat, Future<Map<String, ChampionsUsageEntry>>> _loading =
 /// Loaded alongside the first usage table; empty until then.
 Set<String> _pending = const {};
 Future<void>? _pendingLoading;
+Set<String>? _pendingOverride;
+
+/// Test seam: stands in for `assets/champions_pending.json`, whose
+/// contents are transient (the list self-prunes to empty between
+/// patches, so a test cannot rely on what it holds). Null restores the
+/// asset list.
+@visibleForTesting
+set debugPendingSpecies(Set<String>? species) => _pendingOverride = species;
+
+Set<String> get _pendingSpecies => _pendingOverride ?? _pending;
 
 Future<void> _loadPending() async {
   try {
@@ -237,7 +248,8 @@ bool isInChampions(String pokemonName, {ChampionsFormat? format}) {
   final base = _stripFormSuffix(pokemonName);
   if (c.containsKey(base)) return true;
   // Day-one entrants without statistics yet (both formats).
-  return _pending.contains(pokemonName) || _pending.contains(base);
+  return _pendingSpecies.contains(pokemonName) ||
+      _pendingSpecies.contains(base);
 }
 
 /// "Morpeko (Hangry Mode)" → "Morpeko". Returns [name] unchanged

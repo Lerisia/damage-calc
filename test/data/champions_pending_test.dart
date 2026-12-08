@@ -31,21 +31,42 @@ void main() {
   test('pending species count as in Champions in both formats', () async {
     await loadChampionsUsage(format: ChampionsFormat.singles);
     await loadChampionsUsage(format: ChampionsFormat.doubles);
-    final names = await pending();
-    expect(names, contains('Dondozo'));
-    for (final n in names) {
-      expect(isInChampions(n, format: ChampionsFormat.singles), isTrue, reason: n);
-      expect(isInChampions(n, format: ChampionsFormat.doubles), isTrue, reason: n);
+    // The asset list is transient (empty between patches), so stand in
+    // a species that no usage table ranks.
+    final dex = await loadPokedex();
+    final outsider = dex
+        .firstWhere((p) =>
+            championsUsageFor(p.name, format: ChampionsFormat.singles) == null &&
+            championsUsageFor(p.name, format: ChampionsFormat.doubles) == null &&
+            !p.name.contains(' ('))
+        .name;
+    expect(isInChampions(outsider, format: ChampionsFormat.singles), isFalse);
+    debugPendingSpecies = {outsider};
+    try {
+      expect(isInChampions(outsider, format: ChampionsFormat.singles), isTrue);
+      expect(isInChampions(outsider, format: ChampionsFormat.doubles), isTrue);
+      // A form of a pending species counts through its base name.
+      expect(isInChampions('$outsider (Some Form)', format: ChampionsFormat.singles), isTrue);
+      // No usage data is invented for them.
+      expect(championsUsageFor(outsider, format: ChampionsFormat.singles), isNull);
+    } finally {
+      debugPendingSpecies = null;
     }
-    // No usage data is invented for them.
-    expect(championsUsageFor('Dondozo', format: ChampionsFormat.singles), isNull);
+    expect(isInChampions(outsider, format: ChampionsFormat.singles), isFalse);
     // Ranked species and unknown names behave as before.
     expect(isInChampions('Garchomp', format: ChampionsFormat.singles), isTrue);
     expect(isInChampions('No Such Pokémon', format: ChampionsFormat.singles), isFalse);
   });
 
-  test('Mega entrants are listed explicitly (no form fallback for "Mega X")', () async {
-    final names = await pending();
-    expect(names, containsAll(['Mega Latias', 'Mega Latios', 'Mega Heatran', 'Mega Tatsugiri']));
+  test('the asset list only holds species both tables have yet to rank', () async {
+    await loadChampionsUsage(format: ChampionsFormat.singles);
+    await loadChampionsUsage(format: ChampionsFormat.doubles);
+    // tools/prune_champions_pending.py drops a name once BOTH formats
+    // rank it; a name still listed must be missing from at least one.
+    for (final n in await pending()) {
+      final ranked = championsUsageFor(n, format: ChampionsFormat.singles) != null &&
+          championsUsageFor(n, format: ChampionsFormat.doubles) != null;
+      expect(ranked, isFalse, reason: '$n is ranked in both formats but still pending');
+    }
   });
 }

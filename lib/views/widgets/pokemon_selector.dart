@@ -85,10 +85,23 @@ class _PokemonSelectorState extends State<PokemonSelector> {
     // Empty-mode rest follows Champions usage rank with Megas next to
     // their base species (see usageOrder). Equal-relevance ties on a
     // query fall back to dex order (SearchIndex default).
+    //
+    // The selected species' own forms (its Megas, Battle Bond
+    // Greninja …) follow it at the top of the default list instead of
+    // sitting at the base's rank slot further down — the likeliest next
+    // pick is the transformation of what is already in the slot.
+    final sel = _selected;
+    final ownForms = sel == null
+        ? const <Pokemon>[]
+        : [
+            for (final p in _visible)
+              if (p.allBaseSpecies.contains(sel.name) && _passesFilter(p)) p,
+          ];
     return pickerSuggestions(
       index,
       query,
       hoist: _selected,
+      pins: ownForms,
       allow: _passesFilter,
       restSort: (a, b) =>
           (_order[a.name] ?? 0).compareTo(_order[b.name] ?? 0),

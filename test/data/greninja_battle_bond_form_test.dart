@@ -40,6 +40,18 @@ void main() {
     expect(bond.nameJa, equals(base.nameJa));
   });
 
+  test('it is reached from Greninja through the form toggle in the Mega slot', () {
+    final bond = byName('Greninja (Battle Bond)');
+    expect(bond.formChange, equals('battle'));
+    expect(bond.baseSpecies, equals('Greninja'));
+    expect(battleFormFor('Greninja')?.name, equals('Greninja (Battle Bond)'));
+  });
+
+  test('it is male-only (ROM personal 0658001 sex = 1)', () {
+    expect(byName('Greninja (Battle Bond)').genderRate, equals(0));
+    expect(byName('Greninja').genderRate, equals(1));
+  });
+
   test('the base Greninja keeps Torrent / Protean only', () {
     expect(byName('Greninja').abilities, equals(['Torrent', 'Protean']));
   });

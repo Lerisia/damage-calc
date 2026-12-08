@@ -445,8 +445,10 @@ class BattlePokemonState {
     weight = target.weight;
     baseStats = target.baseStats;
     pokemonAbilities = target.abilities;
-    selectedAbility = expandAbilityKey(
-        target.abilities.isNotEmpty ? target.abilities.first : null);
+    // Toggling back to a multi-ability base lands on the same ability a
+    // fresh load would (Greninja → Protean, not Torrent), so a Battle
+    // Bond / Mega round trip doesn't silently change the calc.
+    selectedAbility = expandAbilityKey(_startingAbility(target));
     isMega = target.isMega;
     canDynamax = target.canDynamax;
     canGmax = target.canGmax;
@@ -530,14 +532,9 @@ class BattlePokemonState {
       return;
     }
 
-    // Ability: only override if the curated top pick is actually one
-    // the species can legally run (protects against data drift).
-    if (usage.abilities.isNotEmpty) {
-      final curated = usage.abilities.first.name;
-      if (pokemon.abilities.contains(curated)) {
-        selectedAbility = expandAbilityKey(curated);
-      }
-    }
+    // Ability: the curated top pick when the species can legally run
+    // it (protects against data drift), else the first ability.
+    selectedAbility = expandAbilityKey(_startingAbility(pokemon));
 
     // Item: mega forms already pinned their stone above; base forms
     // take the community's top pick as-is, Mega Stones included.
@@ -587,6 +584,18 @@ class BattlePokemonState {
         criticals[i] = m.hasTag(MoveTags.alwaysCrit);
       }
     }
+  }
+
+  /// The ability a freshly loaded [pokemon] starts with: the Champions
+  /// usage top pick when the species can legally run it, otherwise its
+  /// first ability. Shared by [applyPokemon] and the form toggles.
+  String? _startingAbility(Pokemon pokemon) {
+    final usage = championsUsageFor(pokemon.name);
+    if (usage != null && usage.abilities.isNotEmpty) {
+      final curated = usage.abilities.first.name;
+      if (pokemon.abilities.contains(curated)) return curated;
+    }
+    return pokemon.abilities.isNotEmpty ? pokemon.abilities.first : null;
   }
 
   void _resetMoveSlots() {

@@ -1721,7 +1721,9 @@
     "weight": 40.0,
     "height": 1.5,
     "finalEvo": true,
-    "genderRate": 1,
+    "genderRate": 0,
+    "formChange": "battle",
+    "baseSpecies": "Greninja",
     "nameEn": "Greninja (Battle Bond)"
   }
 ]
