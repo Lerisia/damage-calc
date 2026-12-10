@@ -2,7 +2,7 @@
   "_meta": {
     "source": "Pokemon Champions in-game Battle Data via champs.pokedb.tokyo",
     "format": "Season M-9 / double",
-    "updatedAt": "2026-12-09",
+    "updatedAt": "2026-12-10",
     "curatedBy": "auto: champs.pokedb.tokyo (defaultMoves = role/group rule of 2026-04-30)",
     "notes": "Entries are ordered by descending in-game usage. pct is optional and left null when only rank order was recorded. Items/moves/natures with <1% usage are omitted from newer entries to reduce noise."
   },
@@ -1102,7 +1102,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 26,
+    "usageRank": 27,
     "abilities": [
       {
         "name": "Drizzle",
@@ -1738,7 +1738,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 25,
+    "usageRank": 24,
     "abilities": [
       {
         "name": "Stamina",
@@ -2040,7 +2040,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 50,
+    "usageRank": 49,
     "abilities": [
       {
         "name": "Torrent",
@@ -2515,7 +2515,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 27,
+    "usageRank": 25,
     "abilities": [
       {
         "name": "Clear Body",
@@ -3244,7 +3244,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 22,
+    "usageRank": 21,
     "abilities": [
       {
         "name": "Flower Veil",
@@ -3764,7 +3764,7 @@
       "spd": 2,
       "spe": 0
     },
-    "usageRank": 36,
+    "usageRank": 35,
     "abilities": [
       {
         "name": "Competitive",
@@ -4356,7 +4356,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 100,
+    "usageRank": 97,
     "abilities": [
       {
         "name": "Levitate",
@@ -4924,7 +4924,7 @@
       "spd": 1,
       "spe": 0
     },
-    "usageRank": 95,
+    "usageRank": 96,
     "abilities": [
       {
         "name": "Scrappy",
@@ -5315,7 +5315,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 143,
+    "usageRank": 145,
     "abilities": [
       {
         "name": "Unnerve",
@@ -5976,7 +5976,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 86,
+    "usageRank": 87,
     "abilities": [
       {
         "name": "Overgrow",
@@ -6379,7 +6379,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 77,
+    "usageRank": 78,
     "abilities": [
       {
         "name": "Frisk",
@@ -6496,7 +6496,7 @@
       "spd": 2,
       "spe": 0
     },
-    "usageRank": 110,
+    "usageRank": 112,
     "abilities": [
       {
         "name": "Intimidate",
@@ -6637,7 +6637,7 @@
       "spd": 0,
       "spe": 2
     },
-    "usageRank": 158,
+    "usageRank": 153,
     "abilities": [
       {
         "name": "Levitate",
@@ -7197,7 +7197,7 @@
       "spd": 2,
       "spe": 0
     },
-    "usageRank": 109,
+    "usageRank": 110,
     "abilities": [
       {
         "name": "Inner Focus",
@@ -7346,7 +7346,7 @@
       "spd": 32,
       "spe": 0
     },
-    "usageRank": 101,
+    "usageRank": 99,
     "abilities": [
       {
         "name": "Mirror Armor",
@@ -7491,7 +7491,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 113,
+    "usageRank": 109,
     "abilities": [
       {
         "name": "Levitate",
@@ -7862,7 +7862,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 88,
+    "usageRank": 86,
     "abilities": [
       {
         "name": "Flash Fire",
@@ -8007,7 +8007,7 @@
       "spd": 0,
       "spe": 2
     },
-    "usageRank": 80,
+    "usageRank": 77,
     "abilities": [
       {
         "name": "Technician",
@@ -8140,7 +8140,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 75,
+    "usageRank": 76,
     "abilities": [
       {
         "name": "Sharpness",
@@ -8289,7 +8289,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 83,
+    "usageRank": 82,
     "abilities": [
       {
         "name": "Illusion",
@@ -8753,7 +8753,7 @@
       "spd": 2,
       "spe": 0
     },
-    "usageRank": 82,
+    "usageRank": 83,
     "abilities": [
       {
         "name": "Unaware",
@@ -8906,7 +8906,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 52,
+    "usageRank": 50,
     "abilities": [
       {
         "name": "Clear Body",
@@ -9458,7 +9458,7 @@
     ]
   },
   "Dragalge": {
-    "usageRank": 172,
+    "usageRank": 179,
     "abilities": [
       {
         "name": "Adaptability",
@@ -9728,7 +9728,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 118,
+    "usageRank": 115,
     "abilities": [
       {
         "name": "Intimidate",
@@ -9990,7 +9990,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 184,
+    "usageRank": 180,
     "abilities": [
       {
         "name": "Drought",
@@ -10107,7 +10107,7 @@
     ]
   },
   "Vileplume": {
-    "usageRank": 237,
+    "usageRank": 238,
     "abilities": [
       {
         "name": "Chlorophyll",
@@ -10470,7 +10470,7 @@
       "spd": 0,
       "spe": 0
     },
-    "usageRank": 111,
+    "usageRank": 106,
     "abilities": [
       {
         "name": "Stance Change",
@@ -10619,7 +10619,7 @@
       "spd": 1,
       "spe": 32
     },
-    "usageRank": 98,
+    "usageRank": 101,
     "abilities": [
       {
         "name": "Soundproof",
@@ -10776,7 +10776,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 106,
+    "usageRank": 108,
     "abilities": [
       {
         "name": "Protean",
@@ -10925,7 +10925,7 @@
       "spd": 2,
       "spe": 0
     },
-    "usageRank": 51,
+    "usageRank": 52,
     "abilities": [
       {
         "name": "Flame Body",
@@ -11211,7 +11211,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 144,
+    "usageRank": 146,
     "abilities": [
       {
         "name": "Snow Warning",
@@ -11348,7 +11348,7 @@
       "spd": 2,
       "spe": 0
     },
-    "usageRank": 97,
+    "usageRank": 95,
     "abilities": [
       {
         "name": "Contrary",
@@ -12057,7 +12057,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 79,
+    "usageRank": 75,
     "abilities": [
       {
         "name": "Inner Focus",
@@ -12178,7 +12178,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 170,
+    "usageRank": 163,
     "abilities": [
       {
         "name": "Tough Claws",
@@ -12259,7 +12259,7 @@
       "spd": 32,
       "spe": 0
     },
-    "usageRank": 140,
+    "usageRank": 141,
     "abilities": [
       {
         "name": "Prankster",
@@ -12400,7 +12400,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 96,
+    "usageRank": 98,
     "abilities": [
       {
         "name": "Mold Breaker",
@@ -12658,7 +12658,7 @@
       "spd": 1,
       "spe": 0
     },
-    "usageRank": 102,
+    "usageRank": 100,
     "abilities": [
       {
         "name": "Flash Fire",
@@ -12799,7 +12799,7 @@
       "spd": 1,
       "spe": 32
     },
-    "usageRank": 107,
+    "usageRank": 111,
     "abilities": [
       {
         "name": "Swift Swim",
@@ -12956,7 +12956,7 @@
       "spd": 2,
       "spe": 0
     },
-    "usageRank": 127,
+    "usageRank": 125,
     "abilities": [
       {
         "name": "Iron Fist",
@@ -13081,7 +13081,7 @@
       "spd": 0,
       "spe": 0
     },
-    "usageRank": 112,
+    "usageRank": 105,
     "abilities": [
       {
         "name": "Water Bubble",
@@ -13335,7 +13335,7 @@
       "spd": 0,
       "spe": 0
     },
-    "usageRank": 164,
+    "usageRank": 172,
     "abilities": [
       {
         "name": "Hyper Cutter",
@@ -13448,7 +13448,7 @@
       "spd": 32,
       "spe": 0
     },
-    "usageRank": 194,
+    "usageRank": 188,
     "abilities": [
       {
         "name": "Heavy Metal",
@@ -13916,7 +13916,7 @@
       "spd": 0,
       "spe": 2
     },
-    "usageRank": 152,
+    "usageRank": 149,
     "abilities": [
       {
         "name": "Electromorphosis",
@@ -14017,7 +14017,7 @@
       "spd": 2,
       "spe": 0
     },
-    "usageRank": 151,
+    "usageRank": 150,
     "abilities": [
       {
         "name": "Sturdy",
@@ -14118,7 +14118,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 108,
+    "usageRank": 113,
     "abilities": [
       {
         "name": "Speed Boost",
@@ -14251,7 +14251,7 @@
     ]
   },
   "Heliolisk": {
-    "usageRank": 191,
+    "usageRank": 190,
     "abilities": [
       {
         "name": "Solar Power",
@@ -14356,7 +14356,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 133,
+    "usageRank": 136,
     "abilities": [
       {
         "name": "Unburden",
@@ -14485,7 +14485,7 @@
       "spd": 0,
       "spe": 0
     },
-    "usageRank": 132,
+    "usageRank": 134,
     "abilities": [
       {
         "name": "Regenerator",
@@ -14622,7 +14622,7 @@
       "spd": 2,
       "spe": 0
     },
-    "usageRank": 167,
+    "usageRank": 166,
     "abilities": [
       {
         "name": "Unaware",
@@ -14977,7 +14977,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 125,
+    "usageRank": 127,
     "abilities": [
       {
         "name": "Zero to Hero",
@@ -15102,7 +15102,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 145,
+    "usageRank": 143,
     "abilities": [
       {
         "name": "Volt Absorb",
@@ -15219,7 +15219,7 @@
       "spd": 0,
       "spe": 0
     },
-    "usageRank": 129,
+    "usageRank": 128,
     "abilities": [
       {
         "name": "Sap Sipper",
@@ -15501,7 +15501,7 @@
       "spd": 0,
       "spe": 0
     },
-    "usageRank": 186,
+    "usageRank": 177,
     "abilities": [
       {
         "name": "Static",
@@ -16150,7 +16150,7 @@
       "spd": 0,
       "spe": 0
     },
-    "usageRank": 206,
+    "usageRank": 207,
     "abilities": [
       {
         "name": "Magic Guard",
@@ -16231,7 +16231,7 @@
       "spd": 2,
       "spe": 32
     },
-    "usageRank": 146,
+    "usageRank": 148,
     "abilities": [
       {
         "name": "Imposter",
@@ -16335,7 +16335,7 @@
       "spd": 2,
       "spe": 0
     },
-    "usageRank": 159,
+    "usageRank": 152,
     "abilities": [
       {
         "name": "Inner Focus",
@@ -16472,7 +16472,7 @@
       "spd": 2,
       "spe": 0
     },
-    "usageRank": 128,
+    "usageRank": 129,
     "abilities": [
       {
         "name": "Inner Focus",
@@ -16601,7 +16601,7 @@
       "spd": 32,
       "spe": 0
     },
-    "usageRank": 116,
+    "usageRank": 117,
     "abilities": [
       {
         "name": "Infiltrator",
@@ -16730,7 +16730,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 185,
+    "usageRank": 183,
     "abilities": [
       {
         "name": "Scrappy",
@@ -16843,7 +16843,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 168,
+    "usageRank": 169,
     "abilities": [
       {
         "name": "Intimidate",
@@ -16984,7 +16984,7 @@
       "spd": 32,
       "spe": 0
     },
-    "usageRank": 169,
+    "usageRank": 170,
     "abilities": [
       {
         "name": "Mummy",
@@ -17093,7 +17093,7 @@
     ]
   },
   "Frost Rotom": {
-    "usageRank": 229,
+    "usageRank": 230,
     "abilities": [
       {
         "name": "Levitate",
@@ -17299,7 +17299,7 @@
     ]
   },
   "Mr. Rime": {
-    "usageRank": 176,
+    "usageRank": 186,
     "abilities": [
       {
         "name": "Ice Body",
@@ -17372,7 +17372,7 @@
       "spd": 2,
       "spe": 32
     },
-    "usageRank": 115,
+    "usageRank": 116,
     "abilities": [
       {
         "name": "Cloud Nine",
@@ -17509,7 +17509,7 @@
     ]
   },
   "Feraligatr": {
-    "usageRank": 175,
+    "usageRank": 173,
     "abilities": [
       {
         "name": "Sheer Force",
@@ -17614,7 +17614,7 @@
       "spd": 0,
       "spe": 0
     },
-    "usageRank": 148,
+    "usageRank": 144,
     "abilities": [
       {
         "name": "Snow Cloak",
@@ -17735,7 +17735,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 138,
+    "usageRank": 139,
     "abilities": [
       {
         "name": "Sturdy",
@@ -17832,7 +17832,7 @@
     ]
   },
   "Scolipede": {
-    "usageRank": 207,
+    "usageRank": 206,
     "abilities": [
       {
         "name": "Speed Boost",
@@ -18070,7 +18070,7 @@
       "spd": 0,
       "spe": 0
     },
-    "usageRank": 214,
+    "usageRank": 210,
     "abilities": [
       {
         "name": "Regenerator",
@@ -18171,7 +18171,7 @@
     ]
   },
   "Mow Rotom": {
-    "usageRank": 264,
+    "usageRank": 261,
     "abilities": [
       {
         "name": "Levitate",
@@ -18248,7 +18248,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 199,
+    "usageRank": 201,
     "abilities": [
       {
         "name": "Anger Point",
@@ -18373,7 +18373,7 @@
       "spd": 32,
       "spe": 0
     },
-    "usageRank": 200,
+    "usageRank": 203,
     "abilities": [
       {
         "name": "Earth Eater",
@@ -18486,7 +18486,7 @@
       "spd": 2,
       "spe": 0
     },
-    "usageRank": 187,
+    "usageRank": 189,
     "abilities": [
       {
         "name": "Quick Draw",
@@ -18587,7 +18587,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 150,
+    "usageRank": 151,
     "abilities": [
       {
         "name": "Intimidate",
@@ -18688,7 +18688,7 @@
       "spd": 0,
       "spe": 0
     },
-    "usageRank": 178,
+    "usageRank": 182,
     "abilities": [
       {
         "name": "Guts",
@@ -18785,7 +18785,7 @@
     ]
   },
   "Liepard": {
-    "usageRank": 155,
+    "usageRank": 156,
     "abilities": [
       {
         "name": "Prankster",
@@ -18890,7 +18890,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 201,
+    "usageRank": 200,
     "abilities": [
       {
         "name": "Frisk",
@@ -18999,7 +18999,7 @@
       "spd": 0,
       "spe": 0
     },
-    "usageRank": 183,
+    "usageRank": 184,
     "abilities": [
       {
         "name": "Bulletproof",
@@ -19116,7 +19116,7 @@
       "spd": 2,
       "spe": 0
     },
-    "usageRank": 154,
+    "usageRank": 155,
     "abilities": [
       {
         "name": "Aroma Veil",
@@ -19253,7 +19253,7 @@
       "spd": 0,
       "spe": 0
     },
-    "usageRank": 188,
+    "usageRank": 192,
     "abilities": [
       {
         "name": "Mega Launcher",
@@ -19342,7 +19342,7 @@
       "spd": 32,
       "spe": 0
     },
-    "usageRank": 141,
+    "usageRank": 140,
     "abilities": [
       {
         "name": "Sand Stream",
@@ -19467,7 +19467,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 156,
+    "usageRank": 158,
     "abilities": [
       {
         "name": "Blaze",
@@ -19592,7 +19592,7 @@
       "spd": 2,
       "spe": 0
     },
-    "usageRank": 182,
+    "usageRank": 181,
     "abilities": [
       {
         "name": "Wandering Spirit",
@@ -19713,7 +19713,7 @@
       "spd": 0,
       "spe": 0
     },
-    "usageRank": 189,
+    "usageRank": 191,
     "abilities": [
       {
         "name": "Snow Warning",
@@ -19818,7 +19818,7 @@
     ]
   },
   "Falinks": {
-    "usageRank": 246,
+    "usageRank": 243,
     "abilities": [
       {
         "name": "Defiant",
@@ -19887,7 +19887,7 @@
     ]
   },
   "Heracross": {
-    "usageRank": 163,
+    "usageRank": 164,
     "abilities": [
       {
         "name": "Moxie",
@@ -19988,7 +19988,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 173,
+    "usageRank": 168,
     "abilities": [
       {
         "name": "Lightning Rod",
@@ -20210,7 +20210,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 153,
+    "usageRank": 157,
     "abilities": [
       {
         "name": "Inner Focus",
@@ -20315,7 +20315,7 @@
     ]
   },
   "Typhlosion": {
-    "usageRank": 213,
+    "usageRank": 218,
     "abilities": [
       {
         "name": "Flash Fire",
@@ -20388,7 +20388,7 @@
     ]
   },
   "Aromatisse": {
-    "usageRank": 174,
+    "usageRank": 171,
     "abilities": [
       {
         "name": "Aroma Veil",
@@ -20489,7 +20489,7 @@
     ]
   },
   "Barbaracle": {
-    "usageRank": 261,
+    "usageRank": 263,
     "abilities": [
       {
         "name": "Tough Claws",
@@ -20554,7 +20554,7 @@
     ]
   },
   "Audino": {
-    "usageRank": 120,
+    "usageRank": 121,
     "abilities": [
       {
         "name": "Healer",
@@ -20687,7 +20687,7 @@
     ]
   },
   "Torterra": {
-    "usageRank": 192,
+    "usageRank": 195,
     "abilities": [
       {
         "name": "Shell Armor",
@@ -20792,7 +20792,7 @@
       "spd": 0,
       "spe": 0
     },
-    "usageRank": 139,
+    "usageRank": 138,
     "abilities": [
       {
         "name": "Pure Power",
@@ -20921,7 +20921,7 @@
       "spd": 1,
       "spe": 32
     },
-    "usageRank": 198,
+    "usageRank": 194,
     "abilities": [
       {
         "name": "Oblivious",
@@ -21010,7 +21010,7 @@
     ]
   },
   "Vaporeon": {
-    "usageRank": 204,
+    "usageRank": 202,
     "abilities": [
       {
         "name": "Water Absorb",
@@ -21083,7 +21083,7 @@
     ]
   },
   "Musharna": {
-    "usageRank": 243,
+    "usageRank": 252,
     "abilities": [
       {
         "name": "Telepathy",
@@ -21164,7 +21164,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 223,
+    "usageRank": 216,
     "abilities": [
       {
         "name": "Magic Bounce",
@@ -21261,7 +21261,7 @@
       "spd": 0,
       "spe": 2
     },
-    "usageRank": 202,
+    "usageRank": 199,
     "abilities": [
       {
         "name": "Dry Skin",
@@ -21354,7 +21354,7 @@
     ]
   },
   "Garganacl": {
-    "usageRank": 226,
+    "usageRank": 228,
     "abilities": [
       {
         "name": "Purifying Salt",
@@ -21548,7 +21548,7 @@
     ]
   },
   "Chimecho": {
-    "usageRank": 166,
+    "usageRank": 167,
     "abilities": [
       {
         "name": "Levitate",
@@ -21665,7 +21665,7 @@
       "spd": 2,
       "spe": 32
     },
-    "usageRank": 190,
+    "usageRank": 187,
     "abilities": [
       {
         "name": "Intimidate",
@@ -21855,7 +21855,7 @@
     ]
   },
   "Trevenant": {
-    "usageRank": 210,
+    "usageRank": 217,
     "abilities": [
       {
         "name": "Frisk",
@@ -22158,7 +22158,7 @@
       "spd": 0,
       "spe": 2
     },
-    "usageRank": 211,
+    "usageRank": 214,
     "abilities": [
       {
         "name": "Chlorophyll",
@@ -22267,7 +22267,7 @@
       "spd": 2,
       "spe": 0
     },
-    "usageRank": 218,
+    "usageRank": 223,
     "abilities": [
       {
         "name": "Sheer Force",
@@ -22457,7 +22457,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 228,
+    "usageRank": 231,
     "abilities": [
       {
         "name": "Speed Boost",
@@ -22558,7 +22558,7 @@
       "spd": 1,
       "spe": 32
     },
-    "usageRank": 217,
+    "usageRank": 215,
     "abilities": [
       {
         "name": "Swift Swim",
@@ -22647,7 +22647,7 @@
       "spd": 2,
       "spe": 32
     },
-    "usageRank": 212,
+    "usageRank": 211,
     "abilities": [
       {
         "name": "Chlorophyll",
@@ -22744,7 +22744,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 248,
+    "usageRank": 246,
     "abilities": [
       {
         "name": "Hunger Switch",
@@ -22813,7 +22813,7 @@
       "spd": 2,
       "spe": 0
     },
-    "usageRank": 205,
+    "usageRank": 204,
     "abilities": [
       {
         "name": "Reckless",
@@ -22918,7 +22918,7 @@
     ]
   },
   "Goodra": {
-    "usageRank": 241,
+    "usageRank": 240,
     "abilities": [
       {
         "name": "Gooey",
@@ -23015,7 +23015,7 @@
     ]
   },
   "Hisuian Avalugg": {
-    "usageRank": 225,
+    "usageRank": 227,
     "abilities": [
       {
         "name": "Sturdy",
@@ -23112,7 +23112,7 @@
     ]
   },
   "Pidgeot": {
-    "usageRank": 238,
+    "usageRank": 236,
     "abilities": [
       {
         "name": "Keen Eye",
@@ -23169,7 +23169,7 @@
     ]
   },
   "Pinsir": {
-    "usageRank": 231,
+    "usageRank": 229,
     "abilities": [
       {
         "name": "Hyper Cutter",
@@ -23230,7 +23230,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 193,
+    "usageRank": 197,
     "abilities": [
       {
         "name": "Competitive",
@@ -23443,7 +23443,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 256,
+    "usageRank": 254,
     "abilities": [
       {
         "name": "Strong Jaw",
@@ -23536,7 +23536,7 @@
     ]
   },
   "Luxray": {
-    "usageRank": 216,
+    "usageRank": 219,
     "abilities": [
       {
         "name": "Intimidate",
@@ -23617,7 +23617,7 @@
     ]
   },
   "Roserade": {
-    "usageRank": 249,
+    "usageRank": 245,
     "abilities": [
       {
         "name": "Natural Cure",
@@ -23674,7 +23674,7 @@
     ]
   },
   "Beedrill": {
-    "usageRank": 180,
+    "usageRank": 174,
     "abilities": [
       {
         "name": "Sniper",
@@ -23743,7 +23743,7 @@
     ]
   },
   "Pangoro": {
-    "usageRank": 235,
+    "usageRank": 234,
     "abilities": [
       {
         "name": "Scrappy",
@@ -23820,7 +23820,7 @@
       "spd": 0,
       "spe": 0
     },
-    "usageRank": 215,
+    "usageRank": 212,
     "abilities": [
       {
         "name": "Flower Veil",
@@ -23933,7 +23933,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 87,
+    "usageRank": 88,
     "abilities": [
       {
         "name": "Justified",
@@ -24034,7 +24034,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 252,
+    "usageRank": 248,
     "abilities": [
       {
         "name": "Huge Power",
@@ -24215,7 +24215,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 219,
+    "usageRank": 222,
     "abilities": [
       {
         "name": "Surge Surfer",
@@ -24280,7 +24280,7 @@
     ]
   },
   "Zoroark": {
-    "usageRank": 239,
+    "usageRank": 237,
     "abilities": [
       {
         "name": "Illusion",
@@ -24421,7 +24421,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 195,
+    "usageRank": 198,
     "abilities": [
       {
         "name": "Motor Drive",
@@ -24704,7 +24704,7 @@
     ]
   },
   "Flapple": {
-    "usageRank": 270,
+    "usageRank": 269,
     "abilities": [
       {
         "name": "Hustle",
@@ -24765,7 +24765,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 221,
+    "usageRank": 220,
     "abilities": [
       {
         "name": "Frisk",
@@ -24870,7 +24870,7 @@
     ]
   },
   "Decidueye": {
-    "usageRank": 260,
+    "usageRank": 258,
     "abilities": [
       {
         "name": "Overgrow",
@@ -24923,7 +24923,7 @@
     ]
   },
   "Rotom": {
-    "usageRank": 285,
+    "usageRank": 282,
     "abilities": [
       {
         "name": "Levitate",
@@ -25036,7 +25036,7 @@
       "spd": 32,
       "spe": 0
     },
-    "usageRank": 257,
+    "usageRank": 259,
     "abilities": [
       {
         "name": "Sturdy",
@@ -25093,7 +25093,7 @@
     ]
   },
   "Avalugg": {
-    "usageRank": 266,
+    "usageRank": 265,
     "abilities": [
       {
         "name": "Sturdy",
@@ -25146,7 +25146,7 @@
     ]
   },
   "Passimian": {
-    "usageRank": 269,
+    "usageRank": 264,
     "abilities": [
       {
         "name": "Defiant",
@@ -25207,7 +25207,7 @@
       "spd": 1,
       "spe": 0
     },
-    "usageRank": 230,
+    "usageRank": 226,
     "abilities": [
       {
         "name": "Flash Fire",
@@ -25332,7 +25332,7 @@
     ]
   },
   "Qwilfish": {
-    "usageRank": 272,
+    "usageRank": 275,
     "abilities": [
       {
         "name": "Intimidate",
@@ -25413,7 +25413,7 @@
     ]
   },
   "Dedenne": {
-    "usageRank": 242,
+    "usageRank": 250,
     "abilities": [
       {
         "name": "Plus",
@@ -25670,7 +25670,7 @@
     ]
   },
   "Arbok": {
-    "usageRank": 244,
+    "usageRank": 239,
     "abilities": [
       {
         "name": "Intimidate",
@@ -25779,7 +25779,7 @@
     ]
   },
   "Simipour": {
-    "usageRank": 282,
+    "usageRank": 281,
     "abilities": [
       {
         "name": "Torrent",
@@ -25840,7 +25840,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 240,
+    "usageRank": 244,
     "abilities": [
       {
         "name": "Unburden",
@@ -26005,7 +26005,7 @@
     ]
   },
   "Garbodor": {
-    "usageRank": 275,
+    "usageRank": 278,
     "abilities": [
       {
         "name": "Weak Armor",
@@ -26247,7 +26247,7 @@
     ]
   },
   "Gourgeist (Small Size)": {
-    "usageRank": 234,
+    "usageRank": 235,
     "abilities": [
       {
         "name": "Frisk",
@@ -26484,7 +26484,7 @@
     ]
   },
   "Simisage": {
-    "usageRank": 284,
+    "usageRank": 283,
     "abilities": [
       {
         "name": "Overgrow",
@@ -26561,7 +26561,7 @@
     ]
   },
   "Simisear": {
-    "usageRank": 283,
+    "usageRank": 285,
     "abilities": [
       {
         "name": "Gluttony",
@@ -26614,7 +26614,7 @@
     ]
   },
   "Watchog": {
-    "usageRank": 276,
+    "usageRank": 273,
     "abilities": [
       {
         "name": "Analytic",
@@ -33659,7 +33659,7 @@
     ]
   },
   "Wigglytuff": {
-    "usageRank": 236,
+    "usageRank": 241,
     "abilities": [
       {
         "name": "Competitive",
@@ -33848,7 +33848,7 @@
     ]
   },
   "Alolan Persian": {
-    "usageRank": 222,
+    "usageRank": 221,
     "abilities": [
       {
         "name": "Fur Coat",
@@ -33949,7 +33949,7 @@
       "spd": 32,
       "spe": 0
     },
-    "usageRank": 227,
+    "usageRank": 225,
     "abilities": [
       {
         "name": "Steely Spirit",
@@ -34722,7 +34722,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 136,
+    "usageRank": 135,
     "abilities": [
       {
         "name": "Libero",
@@ -34851,7 +34851,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 134,
+    "usageRank": 132,
     "abilities": [
       {
         "name": "Sniper",
@@ -34956,7 +34956,7 @@
     ]
   },
   "Thievul": {
-    "usageRank": 263,
+    "usageRank": 268,
     "abilities": [
       {
         "name": "Unburden",
@@ -35017,7 +35017,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 197,
+    "usageRank": 193,
     "abilities": [
       {
         "name": "Punk Rock",
@@ -35122,7 +35122,7 @@
       "spd": 0,
       "spe": 0
     },
-    "usageRank": 220,
+    "usageRank": 213,
     "abilities": [
       {
         "name": "Punk Rock",
@@ -35235,7 +35235,7 @@
       "spd": 2,
       "spe": 0
     },
-    "usageRank": 117,
+    "usageRank": 118,
     "abilities": [
       {
         "name": "Technician",
@@ -35384,7 +35384,7 @@
       "spd": 2,
       "spe": 0
     },
-    "usageRank": 157,
+    "usageRank": 159,
     "abilities": [
       {
         "name": "Scrappy",
@@ -35489,7 +35489,7 @@
       "spd": 2,
       "spe": 0
     },
-    "usageRank": 149,
+    "usageRank": 154,
     "abilities": [
       {
         "name": "Electric Surge",
@@ -35779,7 +35779,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 49,
+    "usageRank": 48,
     "abilities": [
       {
         "name": "Psychic Surge",
@@ -35928,7 +35928,7 @@
     ]
   },
   "Arboliva": {
-    "usageRank": 203,
+    "usageRank": 205,
     "abilities": [
       {
         "name": "Seed Sower",
@@ -36041,7 +36041,7 @@
     ]
   },
   "Squawkabilly": {
-    "usageRank": 250,
+    "usageRank": 251,
     "abilities": [
       {
         "name": "Intimidate",
@@ -36835,7 +36835,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 99,
+    "usageRank": 102,
     "abilities": [
       {
         "name": "Iron Fist",
@@ -36980,7 +36980,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 181,
+    "usageRank": 185,
     "abilities": [
       {
         "name": "Soundproof",
@@ -37580,7 +37580,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 21,
+    "usageRank": 22,
     "abilities": [
       {
         "name": "Unaware",
@@ -37745,7 +37745,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 24,
+    "usageRank": 26,
     "abilities": [
       {
         "name": "Commander",
@@ -37902,7 +37902,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 35,
+    "usageRank": 36,
     "abilities": [
       {
         "name": "Justified",
@@ -38506,7 +38506,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 48,
+    "usageRank": 51,
     "abilities": [
       {
         "name": "Scrappy",
@@ -39106,7 +39106,7 @@
       "spd": 2,
       "spe": 0
     },
-    "usageRank": 57,
+    "usageRank": 58,
     "abilities": [
       {
         "name": "Clear Body",
@@ -39263,7 +39263,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 76,
+    "usageRank": 79,
     "abilities": [
       {
         "name": "Justified",
@@ -39730,7 +39730,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 105,
+    "usageRank": 107,
     "abilities": [
       {
         "name": "Prankster",
@@ -39895,7 +39895,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 121,
+    "usageRank": 120,
     "abilities": [
       {
         "name": "Justified",
@@ -40024,7 +40024,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 135,
+    "usageRank": 133,
     "abilities": [
       {
         "name": "Levitate",
@@ -40161,7 +40161,7 @@
       "spd": 0,
       "spe": 0
     },
-    "usageRank": 177,
+    "usageRank": 176,
     "abilities": [
       {
         "name": "Thick Fat",
@@ -40298,7 +40298,7 @@
       "spd": 0,
       "spe": 32
     },
-    "usageRank": 179,
+    "usageRank": 178,
     "abilities": [
       {
         "name": "Levitate",
@@ -40403,7 +40403,7 @@
     ]
   },
   "Kecleon": {
-    "usageRank": 171,
+    "usageRank": 175,
     "abilities": [
       {
         "name": "Protean",
