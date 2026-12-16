@@ -2,11 +2,11 @@
   "_meta": {
     "source": "Pokemon Champions in-game Battle Data via pokechamdb.com",
     "format": "Season M-9 / single",
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-16",
     "curatedBy": "auto: pokechamdb.com (defaultMoves = role/group rule of 2026-04-30)",
     "notes": "Entries ordered by descending in-game usage. Fetched via spread scraping of pokechamdb's RSC payloads; names mapped JP→EN via nameJa/dexNo.",
     "fillFrom": "champs.pokedb.tokyo — species the primary source had not ranked yet, ranked after its last entry",
-    "fillUpdatedAt": "2026-12-15"
+    "fillUpdatedAt": "2026-12-16"
   },
   "Garchomp": {
     "usageRank": 2,
@@ -21699,154 +21699,79 @@
     }
   },
   "Pinsir": {
-    "usageRank": 191,
+    "defaultSp": {
+      "hp": 1,
+      "atk": 32,
+      "def": 1,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32
+    },
+    "usageRank": 289,
     "abilities": [
       {
         "name": "Moxie",
-        "pct": 57.6
-      },
-      {
-        "name": "Hyper Cutter",
-        "pct": 22.2
+        "pct": 82.8
       },
       {
         "name": "Mold Breaker",
-        "pct": 20.1
+        "pct": 16.1
+      },
+      {
+        "name": "Hyper Cutter",
+        "pct": 1.1
       }
     ],
     "items": [
       {
         "name": "pinsirite",
-        "pct": 92.6
-      },
-      {
-        "name": "choice-scarf",
-        "pct": 4.2
-      },
-      {
-        "name": "focus-sash",
-        "pct": 0.6
-      },
-      {
-        "name": "rocky-helmet",
-        "pct": 0.5
-      },
-      {
-        "name": "leftovers",
-        "pct": 0.4
-      },
-      {
-        "name": "choice-band",
-        "pct": 0.3
-      },
-      {
-        "name": "sitrus-berry",
-        "pct": 0.2
-      },
-      {
-        "name": "focus-band",
-        "pct": 0.2
-      },
-      {
-        "name": "chesto-berry",
-        "pct": 0.2
-      },
-      {
-        "name": "damp-rock",
-        "pct": 0.2
+        "pct": 100.0
       }
     ],
     "moves": [
       {
         "name": "Quick Attack",
-        "pct": 72.2
+        "pct": 100
       },
       {
         "name": "Swords Dance",
-        "pct": 56.7
+        "pct": 91.4
       },
       {
         "name": "Storm Throw",
-        "pct": 48.1
+        "pct": 79.6
       },
       {
         "name": "Thrash",
-        "pct": 45.9
-      },
-      {
-        "name": "Earthquake",
-        "pct": 44.0
+        "pct": 59.1
       },
       {
         "name": "Body Slam",
-        "pct": 30.6
+        "pct": 40.9
+      },
+      {
+        "name": "Earthquake",
+        "pct": 18.3
       },
       {
         "name": "Guillotine",
-        "pct": 21.6
-      },
-      {
-        "name": "Lunge",
-        "pct": 13.4
+        "pct": 4.3
       },
       {
         "name": "Close Combat",
-        "pct": 11.8
+        "pct": 3.2
       },
       {
-        "name": "Feint",
-        "pct": 10.6
+        "name": "Stone Edge",
+        "pct": 3.2
       }
     ],
-    "natures": [
-      {
-        "name": "Jolly",
-        "pct": 75.3
-      },
-      {
-        "name": "Adamant",
-        "pct": 20.5
-      },
-      {
-        "name": "Impish",
-        "pct": 1.9
-      },
-      {
-        "name": "Careful",
-        "pct": 0.5
-      },
-      {
-        "name": "Lonely",
-        "pct": 0.5
-      },
-      {
-        "name": "Hasty",
-        "pct": 0.4
-      },
-      {
-        "name": "Brave",
-        "pct": 0.3
-      },
-      {
-        "name": "Timid",
-        "pct": 0.3
-      },
-      {
-        "name": "Naive",
-        "pct": 0.1
-      },
-      {
-        "name": "Naughty",
-        "pct": 0.1
-      }
-    ],
-    "teras": [],
     "defaultMoves": [
       {
-        "name": "Thrash"
+        "name": "Quick Attack"
       },
       {
-        "name": "Quick Attack"
+        "name": "Thrash"
       },
       {
         "name": "Storm Throw"
@@ -21855,14 +21780,16 @@
         "name": "Swords Dance"
       }
     ],
-    "defaultSp": {
-      "hp": 1,
-      "atk": 32,
-      "def": 1,
-      "spa": 0,
-      "spd": 0,
-      "spe": 32
-    }
+    "natures": [
+      {
+        "name": "Jolly",
+        "pct": 96.8
+      },
+      {
+        "name": "Adamant",
+        "pct": 3.2
+      }
+    ]
   },
   "Mega Pinsir": {
     "defaultSp": {
@@ -21886,51 +21813,47 @@
     "moves": [
       {
         "name": "Quick Attack",
-        "pct": 72.2
+        "pct": 100
       },
       {
         "name": "Swords Dance",
-        "pct": 56.7
+        "pct": 91.4
       },
       {
         "name": "Storm Throw",
-        "pct": 48.1
+        "pct": 79.6
       },
       {
         "name": "Thrash",
-        "pct": 45.9
-      },
-      {
-        "name": "Earthquake",
-        "pct": 44.0
+        "pct": 59.1
       },
       {
         "name": "Body Slam",
-        "pct": 30.6
+        "pct": 40.9
+      },
+      {
+        "name": "Earthquake",
+        "pct": 18.3
       },
       {
         "name": "Guillotine",
-        "pct": 21.6
-      },
-      {
-        "name": "Lunge",
-        "pct": 13.4
+        "pct": 4.3
       },
       {
         "name": "Close Combat",
-        "pct": 11.8
+        "pct": 3.2
       },
       {
-        "name": "Feint",
-        "pct": 10.6
+        "name": "Stone Edge",
+        "pct": 3.2
       }
     ],
     "defaultMoves": [
       {
-        "name": "Thrash"
+        "name": "Quick Attack"
       },
       {
-        "name": "Quick Attack"
+        "name": "Thrash"
       },
       {
         "name": "Storm Throw"
@@ -21942,43 +21865,11 @@
     "natures": [
       {
         "name": "Jolly",
-        "pct": 75.3
+        "pct": 96.8
       },
       {
         "name": "Adamant",
-        "pct": 20.5
-      },
-      {
-        "name": "Impish",
-        "pct": 1.9
-      },
-      {
-        "name": "Careful",
-        "pct": 0.5
-      },
-      {
-        "name": "Lonely",
-        "pct": 0.5
-      },
-      {
-        "name": "Hasty",
-        "pct": 0.4
-      },
-      {
-        "name": "Brave",
-        "pct": 0.3
-      },
-      {
-        "name": "Timid",
-        "pct": 0.3
-      },
-      {
-        "name": "Naive",
-        "pct": 0.1
-      },
-      {
-        "name": "Naughty",
-        "pct": 0.1
+        "pct": 3.2
       }
     ]
   },
